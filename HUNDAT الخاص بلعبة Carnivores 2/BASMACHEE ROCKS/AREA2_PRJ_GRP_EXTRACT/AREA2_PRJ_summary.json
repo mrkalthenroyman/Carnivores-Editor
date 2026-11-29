@@ -1,0 +1,589 @@
+{
+  "source_file": "AREA2.PRJ",
+  "source_size_bytes": 2091,
+  "sha256": "7d906f36302520d07dd3f443ff0a50c78f9711ac940656f2e80b219677b1e32a",
+  "encoding": "utf-8-sig",
+  "metadata": {
+    "Total textures": "68",
+    "Total objects": "22",
+    "Sky loaded": "1",
+    "Sky map loaded": "1",
+    "Version": "2",
+    "Total fog": "2",
+    "Total random sound": "6",
+    "Total ambient sound": "4"
+  },
+  "declared_counts": {
+    "Texture": 68,
+    "Object": 22,
+    "Fog": 2,
+    "Random": 6,
+    "Ambient": 4
+  },
+  "records": {
+    "Texture": [
+      {
+        "index": 1,
+        "name": "POOL",
+        "line": 2
+      },
+      {
+        "index": 2,
+        "name": "sand2",
+        "line": 3
+      },
+      {
+        "index": 3,
+        "name": "SEND_T~2",
+        "line": 4
+      },
+      {
+        "index": 4,
+        "name": "SEND_T~3",
+        "line": 5
+      },
+      {
+        "index": 5,
+        "name": "GRAS1",
+        "line": 6
+      },
+      {
+        "index": 6,
+        "name": "SAND5",
+        "line": 7
+      },
+      {
+        "index": 7,
+        "name": "SAND52",
+        "line": 8
+      },
+      {
+        "index": 8,
+        "name": "SEND_T~1",
+        "line": 9
+      },
+      {
+        "index": 9,
+        "name": "GRASS_~4",
+        "line": 10
+      },
+      {
+        "index": 10,
+        "name": "GRASS_~5",
+        "line": 11
+      },
+      {
+        "index": 11,
+        "name": "GRASS_~6",
+        "line": 12
+      },
+      {
+        "index": 12,
+        "name": "ROCK1",
+        "line": 13
+      },
+      {
+        "index": 13,
+        "name": "A2A",
+        "line": 14
+      },
+      {
+        "index": 14,
+        "name": "A2B",
+        "line": 15
+      },
+      {
+        "index": 15,
+        "name": "A2C",
+        "line": 16
+      },
+      {
+        "index": 16,
+        "name": "A3A",
+        "line": 17
+      },
+      {
+        "index": 17,
+        "name": "A3B",
+        "line": 18
+      },
+      {
+        "index": 18,
+        "name": "A3C",
+        "line": 19
+      },
+      {
+        "index": 19,
+        "name": "STONE2_5",
+        "line": 20
+      },
+      {
+        "index": 20,
+        "name": "STONE_~1",
+        "line": 21
+      },
+      {
+        "index": 21,
+        "name": "STONE_~2",
+        "line": 22
+      },
+      {
+        "index": 22,
+        "name": "STONE_~3",
+        "line": 23
+      },
+      {
+        "index": 23,
+        "name": "rock_t~1",
+        "line": 24
+      },
+      {
+        "index": 24,
+        "name": "rock_t~2",
+        "line": 25
+      },
+      {
+        "index": 25,
+        "name": "rock_t~3",
+        "line": 26
+      },
+      {
+        "index": 26,
+        "name": "er43",
+        "line": 27
+      },
+      {
+        "index": 27,
+        "name": "grass_~7",
+        "line": 28
+      },
+      {
+        "index": 28,
+        "name": "grass_~8",
+        "line": 29
+      },
+      {
+        "index": 29,
+        "name": "grass_~9",
+        "line": 30
+      },
+      {
+        "index": 30,
+        "name": "SAND52_1",
+        "line": 31
+      },
+      {
+        "index": 31,
+        "name": "SEND_WA",
+        "line": 32
+      },
+      {
+        "index": 32,
+        "name": "sand_w2d",
+        "line": 33
+      },
+      {
+        "index": 33,
+        "name": "sand_w2e",
+        "line": 34
+      },
+      {
+        "index": 34,
+        "name": "SEND_WB",
+        "line": 35
+      },
+      {
+        "index": 35,
+        "name": "SEND_WC",
+        "line": 36
+      },
+      {
+        "index": 36,
+        "name": "SEND_WF",
+        "line": 37
+      },
+      {
+        "index": 37,
+        "name": "SAND_W2B",
+        "line": 38
+      },
+      {
+        "index": 38,
+        "name": "SAND_W2C",
+        "line": 39
+      },
+      {
+        "index": 39,
+        "name": "send_wd",
+        "line": 40
+      },
+      {
+        "index": 40,
+        "name": "send_we",
+        "line": 41
+      },
+      {
+        "index": 41,
+        "name": "ground~1",
+        "line": 42
+      },
+      {
+        "index": 42,
+        "name": "ground~2",
+        "line": 43
+      },
+      {
+        "index": 43,
+        "name": "ground~3",
+        "line": 44
+      },
+      {
+        "index": 44,
+        "name": "stone_~1",
+        "line": 45
+      },
+      {
+        "index": 45,
+        "name": "stone_~2",
+        "line": 46
+      },
+      {
+        "index": 46,
+        "name": "stone_~3",
+        "line": 47
+      },
+      {
+        "index": 47,
+        "name": "rock_t~4",
+        "line": 48
+      },
+      {
+        "index": 48,
+        "name": "rock_t~5",
+        "line": 49
+      },
+      {
+        "index": 49,
+        "name": "rock_t~6",
+        "line": 50
+      },
+      {
+        "index": 50,
+        "name": "r1d",
+        "line": 51
+      },
+      {
+        "index": 51,
+        "name": "r1a",
+        "line": 52
+      },
+      {
+        "index": 52,
+        "name": "r1b",
+        "line": 53
+      },
+      {
+        "index": 53,
+        "name": "R1B_1",
+        "line": 54
+      },
+      {
+        "index": 54,
+        "name": "DARKST~1",
+        "line": 55
+      },
+      {
+        "index": 55,
+        "name": "DARKST~2",
+        "line": 56
+      },
+      {
+        "index": 56,
+        "name": "DARKST~3",
+        "line": 57
+      },
+      {
+        "index": 57,
+        "name": "r1b_2",
+        "line": 58
+      },
+      {
+        "index": 58,
+        "name": "lights~1",
+        "line": 59
+      },
+      {
+        "index": 59,
+        "name": "lights~2",
+        "line": 60
+      },
+      {
+        "index": 60,
+        "name": "lights~3",
+        "line": 61
+      },
+      {
+        "index": 61,
+        "name": "stone1_3",
+        "line": 62
+      },
+      {
+        "index": 62,
+        "name": "stone1_3_to_ROA",
+        "line": 63
+      },
+      {
+        "index": 63,
+        "name": "stone1_3_to_ROB",
+        "line": 64
+      },
+      {
+        "index": 64,
+        "name": "stone1_3_to_ROC",
+        "line": 65
+      },
+      {
+        "index": 65,
+        "name": "r3c",
+        "line": 66
+      },
+      {
+        "index": 66,
+        "name": "gras2_to_GRAS1A",
+        "line": 67
+      },
+      {
+        "index": 67,
+        "name": "gras2_to_GRAS1B",
+        "line": 68
+      },
+      {
+        "index": 68,
+        "name": "gras2_to_GRAS1C",
+        "line": 69
+      }
+    ],
+    "Object": [
+      {
+        "index": 1,
+        "name": "palm1f",
+        "line": 71
+      },
+      {
+        "index": 2,
+        "name": "gbush1b",
+        "line": 72
+      },
+      {
+        "index": 3,
+        "name": "stone1",
+        "line": 73
+      },
+      {
+        "index": 4,
+        "name": "palm2d",
+        "line": 74
+      },
+      {
+        "index": 5,
+        "name": "Palm4b",
+        "line": 75
+      },
+      {
+        "index": 6,
+        "name": "palm3c",
+        "line": 76
+      },
+      {
+        "index": 7,
+        "name": "br",
+        "line": 77
+      },
+      {
+        "index": 8,
+        "name": "br3",
+        "line": 78
+      },
+      {
+        "index": 9,
+        "name": "gbush2b",
+        "line": 79
+      },
+      {
+        "index": 10,
+        "name": "pbush1",
+        "line": 80
+      },
+      {
+        "index": 11,
+        "name": "bush2c",
+        "line": 81
+      },
+      {
+        "index": 12,
+        "name": "bush2b",
+        "line": 82
+      },
+      {
+        "index": 13,
+        "name": "bush3a",
+        "line": 83
+      },
+      {
+        "index": 14,
+        "name": "bush3c",
+        "line": 84
+      },
+      {
+        "index": 15,
+        "name": "bush4c",
+        "line": 85
+      },
+      {
+        "index": 16,
+        "name": "3leafs",
+        "line": 86
+      },
+      {
+        "index": 17,
+        "name": "pbush",
+        "line": 87
+      },
+      {
+        "index": 18,
+        "name": "tree3a",
+        "line": 88
+      },
+      {
+        "index": 19,
+        "name": "tree4a",
+        "line": 89
+      },
+      {
+        "index": 20,
+        "name": "bush5a",
+        "line": 90
+      },
+      {
+        "index": 21,
+        "name": "bush5b",
+        "line": 91
+      },
+      {
+        "index": 22,
+        "name": "bush6a",
+        "line": 92
+      }
+    ],
+    "Fog": [
+      {
+        "index": 1,
+        "name": "Default fog",
+        "line": 97
+      },
+      {
+        "index": 2,
+        "name": "fog18",
+        "line": 98
+      }
+    ],
+    "Random": [
+      {
+        "index": 1,
+        "name": "a_criket3dawn",
+        "line": 100
+      },
+      {
+        "index": 2,
+        "name": "a_criket5",
+        "line": 101
+      },
+      {
+        "index": 3,
+        "name": "a_criket7",
+        "line": 102
+      },
+      {
+        "index": 4,
+        "name": "b_CaughtinSand1",
+        "line": 103
+      },
+      {
+        "index": 5,
+        "name": "b_distant_trexCall",
+        "line": 104
+      },
+      {
+        "index": 6,
+        "name": "b_distant_trumpet",
+        "line": 105
+      }
+    ],
+    "Ambient": [
+      {
+        "index": 1,
+        "name": "a_jungle1-wind2",
+        "line": 107
+      },
+      {
+        "index": 2,
+        "name": "a_water_sea",
+        "line": 108
+      },
+      {
+        "index": 3,
+        "name": "a_windsand",
+        "line": 109
+      },
+      {
+        "index": 4,
+        "name": "a_wind_can_1",
+        "line": 110
+      }
+    ]
+  },
+  "checks": {
+    "Texture": {
+      "declared_count": 68,
+      "actual_count": 68,
+      "count_matches": true,
+      "sequence_is_1_based_and_contiguous": true,
+      "duplicate_names": []
+    },
+    "Object": {
+      "declared_count": 22,
+      "actual_count": 22,
+      "count_matches": true,
+      "sequence_is_1_based_and_contiguous": true,
+      "duplicate_names": []
+    },
+    "Fog": {
+      "declared_count": 2,
+      "actual_count": 2,
+      "count_matches": true,
+      "sequence_is_1_based_and_contiguous": true,
+      "duplicate_names": []
+    },
+    "Random": {
+      "declared_count": 6,
+      "actual_count": 6,
+      "count_matches": true,
+      "sequence_is_1_based_and_contiguous": true,
+      "duplicate_names": []
+    },
+    "Ambient": {
+      "declared_count": 4,
+      "actual_count": 4,
+      "count_matches": true,
+      "sequence_is_1_based_and_contiguous": true,
+      "duplicate_names": []
+    }
+  },
+  "errors": [],
+  "object_index_note": "PRJ Object records are numbered from 1; OMap object IDs are zero-based, so map_object_id = PRJ index - 1.",
+  "outputs": [
+    "AREA2_PRJ_records.csv",
+    "AREA2_PRJ_original_copy.txt",
+    "AREA2_PRJ_summary.json"
+  ]
+}

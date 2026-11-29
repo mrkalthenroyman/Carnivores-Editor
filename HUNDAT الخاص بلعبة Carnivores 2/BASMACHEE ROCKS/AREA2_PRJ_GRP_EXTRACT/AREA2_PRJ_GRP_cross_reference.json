@@ -1,0 +1,13 @@
+{
+  "prj_source_sha256": "7d906f36302520d07dd3f443ff0a50c78f9711ac940656f2e80b219677b1e32a",
+  "grp_source_sha256": "056e79fe9de68ae6bc047c2be2344775e4383d952d06d5ed25133c1b6076e29b",
+  "texture_count": 68,
+  "object_count": 22,
+  "grp_layout_status": "PASS_KNOWN_AREA2_GRP_V1_LAYOUT",
+  "transitive_texture_group_count": 15,
+  "notes": [
+    "PRJ texture indices are 1-based in this report.",
+    "GRP transitive texture references are recorded as 1-based indices and resolved against PRJ Texture records.",
+    "The two large GRP regions are retained byte-for-byte; undocumented internal payloads are not guessed."
+  ]
+}
