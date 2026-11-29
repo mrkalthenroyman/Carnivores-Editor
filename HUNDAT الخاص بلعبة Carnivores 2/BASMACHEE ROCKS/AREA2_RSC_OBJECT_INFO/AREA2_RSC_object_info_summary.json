@@ -1,0 +1,24 @@
+{
+  "source_file": "AREA2.RSC",
+  "source_size_bytes": 6787676,
+  "source_sha256": "2ccdf69a6678c9ba1b4d40c6ff60620fff1944d2a995c4a52fb11e3b420d7039",
+  "texture_count": 68,
+  "model_count": 22,
+  "rsc_header_bytes": 32,
+  "texture_record_bytes": 32768,
+  "object_info_table_offset": 2228256,
+  "object_info_record_bytes": 64,
+  "object_info_table_bytes": 1408,
+  "object_info_table_sha256": "a288022b30ee68e34d4536e9a8dc00c8187576b4aaabf05e3d4514bd5ddd987d",
+  "placement_flag_bits": {
+    "PLACEWATER": 1,
+    "PLACEGROUND": 2,
+    "PLACEUSER": 4,
+    "ANIMATED": 2147483648
+  },
+  "outputs": [
+    "AREA2_RSC_object_info.csv",
+    "AREA2_RSC_object_info.bin",
+    "AREA2_RSC_object_info_summary.json"
+  ]
+}
