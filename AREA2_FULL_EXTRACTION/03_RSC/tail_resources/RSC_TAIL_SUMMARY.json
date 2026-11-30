@@ -1,0 +1,67 @@
+{
+  "sky_header_values": [
+    0,
+    70,
+    90,
+    96,
+    136,
+    200
+  ],
+  "sky_picture_size_bytes": 131072,
+  "sky_map_size_bytes": 16384,
+  "fog_entities": [
+    {
+      "fog_rgb": 8355711,
+      "y_begin": 12.0,
+      "mortal": 0,
+      "transparency": 800.0,
+      "fog_limit": 160.0
+    },
+    {
+      "fog_rgb": 14004528,
+      "y_begin": 32.0,
+      "mortal": 0,
+      "transparency": 512.0,
+      "fog_limit": 200.0
+    }
+  ],
+  "random_sound_count": 6,
+  "random_sound_sizes": [
+    105984,
+    163328,
+    109568,
+    129792,
+    109680,
+    203776
+  ],
+  "ambient_sounds": [
+    {
+      "index": 0,
+      "payload_size": 248832,
+      "random_sfx_count": 6,
+      "volume": 96
+    },
+    {
+      "index": 1,
+      "payload_size": 347664,
+      "random_sfx_count": 3,
+      "volume": 128
+    },
+    {
+      "index": 2,
+      "payload_size": 344064,
+      "random_sfx_count": 3,
+      "volume": 20
+    },
+    {
+      "index": 3,
+      "payload_size": 116736,
+      "random_sfx_count": 3,
+      "volume": 256
+    }
+  ],
+  "model_data_end_offset": 4759648,
+  "parsed_file_end_offset": 6787676,
+  "warnings": [],
+  "note": "Sound payloads are exported byte-for-byte; their internal codec/container has not been guessed or converted to WAV."
+}
