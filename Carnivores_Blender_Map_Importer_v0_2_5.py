@@ -23,7 +23,7 @@ from dataclasses import dataclass
 from typing import Dict, List, Optional, Sequence, Tuple
 
 bl_info = {
-    "name": "Carnivores Map Importer4",
+    "name": "Carnivores Map Importer v0.2.5",
     "author": "OpenAI",
     "version": (0, 2, 5),
     "blender": (3, 6, 0),
