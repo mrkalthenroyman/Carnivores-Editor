@@ -104,15 +104,19 @@ class TestAREA2Coverage(unittest.TestCase):
         self.assertEqual(len(tmap1), 512 * 512)
 
         count = 0
+        used_texture_indices = set()
         for y in range(511):
             row = y * 512
             for x in range(511):
-                flags = fmap[row + x]
+                index = row + x
+                flags = fmap[index]
                 if (flags & 0x40) and (flags & 0x03) == 2:
                     count += 1
+                    used_texture_indices.add(tmap1[index])
 
         # The engine renders cells only for x,y in [0, ctMapSize-2].
         self.assertEqual(count, 9238)
+        self.assertEqual(len(used_texture_indices), 44)
 
 
 if __name__ == "__main__":
