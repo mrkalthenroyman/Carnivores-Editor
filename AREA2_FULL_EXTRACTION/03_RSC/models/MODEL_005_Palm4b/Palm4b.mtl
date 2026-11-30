@@ -1,0 +1,20 @@
+# Carnivores AREA2 RSC model materials
+
+newmtl FACE_FLAGS_0005
+Ka 1 1 1
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+Ns 0
+map_Kd ../../model_textures/MODEL_005_Palm4b_TEXTURE.png
+map_d ../../model_textures/MODEL_005_Palm4b_TEXTURE.png
+# sfDoubleSide: two-sided face
+# sfOpacity: zero-colour-key / alpha map exported
+
+newmtl FACE_FLAGS_0080
+Ka 1 1 1
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+Ns 0
+map_Kd ../../model_textures/MODEL_005_Palm4b_TEXTURE.png

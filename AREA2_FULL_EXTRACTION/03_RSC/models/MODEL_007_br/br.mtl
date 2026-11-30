@@ -1,0 +1,9 @@
+# Carnivores AREA2 RSC model materials
+
+newmtl FACE_FLAGS_0080
+Ka 1 1 1
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+Ns 0
+map_Kd ../../model_textures/MODEL_007_br_TEXTURE.png
