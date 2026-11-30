@@ -1,0 +1,268 @@
+{
+  "asset_root": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION",
+  "checks": [
+    {
+      "name": "root directory exists",
+      "passed": true,
+      "detail": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION"
+    },
+    {
+      "name": "manifest exists",
+      "passed": true,
+      "detail": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\00_EXTRACTION_MANIFEST.json"
+    },
+    {
+      "name": "original MAP source SHA-256",
+      "passed": true,
+      "detail": "verified=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\00_SOURCE_ORIGINALS\\AREA2.MAP; size=2228224/2228224; sha256=1771005b2938497d59d3b2d9c5d43eb53dced1de8b78ca601a68e1afde4a55d8"
+    },
+    {
+      "name": "original RSC source SHA-256",
+      "passed": true,
+      "detail": "verified=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\00_SOURCE_ORIGINALS\\AREA2.RSC; size=6787676/6787676; sha256=2ccdf69a6678c9ba1b4d40c6ff60620fff1944d2a995c4a52fb11e3b420d7039"
+    },
+    {
+      "name": "original PRJ source SHA-256",
+      "passed": true,
+      "detail": "verified=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\00_SOURCE_ORIGINALS\\AREA2.PRJ; size=2091/2091; sha256=7d906f36302520d07dd3f443ff0a50c78f9711ac940656f2e80b219677b1e32a"
+    },
+    {
+      "name": "original GRP source SHA-256",
+      "passed": true,
+      "detail": "verified=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\00_SOURCE_ORIGINALS\\AREA2.GRP; size=285452/285452; sha256=056e79fe9de68ae6bc047c2be2344775e4383d952d06d5ed25133c1b6076e29b"
+    },
+    {
+      "name": "full GRP binary copy matches summary size and SHA-256",
+      "passed": true,
+      "detail": "size=285452/285452; sha256=056e79fe9de68ae6bc047c2be2344775e4383d952d06d5ed25133c1b6076e29b"
+    },
+    {
+      "name": "map layer HMap.bin",
+      "passed": true,
+      "detail": "actual=262144; expected=262144; path=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\01_MAP\\layers_raw\\HMap.bin"
+    },
+    {
+      "name": "map layer TMap1.bin",
+      "passed": true,
+      "detail": "actual=262144; expected=262144; path=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\01_MAP\\layers_raw\\TMap1.bin"
+    },
+    {
+      "name": "map layer TMap2.bin",
+      "passed": true,
+      "detail": "actual=262144; expected=262144; path=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\01_MAP\\layers_raw\\TMap2.bin"
+    },
+    {
+      "name": "map layer OMap.bin",
+      "passed": true,
+      "detail": "actual=262144; expected=262144; path=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\01_MAP\\layers_raw\\OMap.bin"
+    },
+    {
+      "name": "map layer FMap.bin",
+      "passed": true,
+      "detail": "actual=262144; expected=262144; path=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\01_MAP\\layers_raw\\FMap.bin"
+    },
+    {
+      "name": "map layer LMap.bin",
+      "passed": true,
+      "detail": "actual=262144; expected=262144; path=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\01_MAP\\layers_raw\\LMap.bin"
+    },
+    {
+      "name": "map layer HMapO.bin",
+      "passed": true,
+      "detail": "actual=262144; expected=262144; path=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\01_MAP\\layers_raw\\HMapO.bin"
+    },
+    {
+      "name": "map layer HMap2.bin",
+      "passed": true,
+      "detail": "actual=262144; expected=262144; path=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\01_MAP\\layers_raw\\HMap2.bin"
+    },
+    {
+      "name": "map layer FogsMap.bin",
+      "passed": true,
+      "detail": "actual=65536; expected=65536; path=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\01_MAP\\layers_raw\\FogsMap.bin"
+    },
+    {
+      "name": "map layer AmbMap.bin",
+      "passed": true,
+      "detail": "actual=65536; expected=65536; path=C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\01_MAP\\layers_raw\\AmbMap.bin"
+    },
+    {
+      "name": "MAP summary rendered terrain cells",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MAP summary rendered terrain triangles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MAP summary OMap cells",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MAP summary landing markers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MAP summary HMapO candidates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV placements row count",
+      "passed": true,
+      "detail": "found 6623; expected 6623"
+    },
+    {
+      "name": "CSV landing_markers row count",
+      "passed": true,
+      "detail": "found 8; expected 8"
+    },
+    {
+      "name": "CSV hmapo_candidates row count",
+      "passed": true,
+      "detail": "found 98; expected 98"
+    },
+    {
+      "name": "CSV models row count",
+      "passed": true,
+      "detail": "found 22; expected 22"
+    },
+    {
+      "name": "CSV terrain_textures row count",
+      "passed": true,
+      "detail": "found 68; expected 68"
+    },
+    {
+      "name": "CSV embedded_tobj row count",
+      "passed": true,
+      "detail": "found 240; expected 240"
+    },
+    {
+      "name": "CSV prj_records row count",
+      "passed": true,
+      "detail": "found 102; expected 102"
+    },
+    {
+      "name": "PRJ resource type counts",
+      "passed": true,
+      "detail": "found {'Texture': 68, 'Object': 22, 'Fog': 2, 'Random': 6, 'Ambient': 4}; expected {'Texture': 68, 'Object': 22, 'Fog': 2, 'Random': 6, 'Ambient': 4}"
+    },
+    {
+      "name": "RSC tail summary and sky/audio payload files exist",
+      "passed": true,
+      "detail": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION\\03_RSC\\tail_resources"
+    },
+    {
+      "name": "RSC tail has six random sounds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "RSC tail has four ambient sounds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "RSC tail has two fog entities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SkyPic.png valid PNG export",
+      "passed": true,
+      "detail": "dimensions=[256, 256]; exported_bytes=34932"
+    },
+    {
+      "name": "RSC tail byte size SkyMap_128x128.bin",
+      "passed": true,
+      "detail": "actual=16384; expected=16384"
+    },
+    {
+      "name": "RSC tail byte size RandomSound_000.bin",
+      "passed": true,
+      "detail": "actual=105984; expected=105984"
+    },
+    {
+      "name": "RSC tail byte size RandomSound_001.bin",
+      "passed": true,
+      "detail": "actual=163328; expected=163328"
+    },
+    {
+      "name": "RSC tail byte size RandomSound_002.bin",
+      "passed": true,
+      "detail": "actual=109568; expected=109568"
+    },
+    {
+      "name": "RSC tail byte size RandomSound_003.bin",
+      "passed": true,
+      "detail": "actual=129792; expected=129792"
+    },
+    {
+      "name": "RSC tail byte size RandomSound_004.bin",
+      "passed": true,
+      "detail": "actual=109680; expected=109680"
+    },
+    {
+      "name": "RSC tail byte size RandomSound_005.bin",
+      "passed": true,
+      "detail": "actual=203776; expected=203776"
+    },
+    {
+      "name": "RSC tail byte size AmbientSound_000.bin",
+      "passed": true,
+      "detail": "actual=248832; expected=248832"
+    },
+    {
+      "name": "RSC tail byte size AmbientSound_001.bin",
+      "passed": true,
+      "detail": "actual=347664; expected=347664"
+    },
+    {
+      "name": "RSC tail byte size AmbientSound_002.bin",
+      "passed": true,
+      "detail": "actual=344064; expected=344064"
+    },
+    {
+      "name": "RSC tail byte size AmbientSound_003.bin",
+      "passed": true,
+      "detail": "actual=116736; expected=116736"
+    },
+    {
+      "name": "RSC tail parser reported no warnings",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all terrain texture files exist",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all 22 model OBJ/JSON/texture assets exist",
+      "passed": true,
+      "detail": "all 22 model directories, model.json, OBJ and texture PNG files found"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "SkyPic.png: raw RSC image payload size is 131072 bytes; PNG export size is compression-dependent and is validated by PNG structure instead"
+  ],
+  "summary": {
+    "expected": {
+      "placements": 6623,
+      "landing_markers": 8,
+      "hmapo_candidates": 98,
+      "models": 22,
+      "terrain_textures": 68,
+      "embedded_tobj": 240,
+      "prj_records": 102
+    },
+    "checks_passed": 49,
+    "checks_total": 49,
+    "errors": 0
+  }
+}
