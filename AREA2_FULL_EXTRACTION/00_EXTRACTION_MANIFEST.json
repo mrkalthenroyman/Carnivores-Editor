@@ -1,0 +1,46 @@
+{
+  "tool_version": "1.0.0",
+  "project_root": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP",
+  "extraction_output": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\AREA2_FULL_EXTRACTION",
+  "source_files": {
+    "MAP": {
+      "file_name": "AREA2.MAP",
+      "source_path": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\source\\AREA2.MAP",
+      "size_bytes": 2228224,
+      "sha256": "1771005b2938497d59d3b2d9c5d43eb53dced1de8b78ca601a68e1afde4a55d8",
+      "copy": "00_SOURCE_ORIGINALS\\AREA2.MAP"
+    },
+    "RSC": {
+      "file_name": "AREA2.RSC",
+      "source_path": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\source\\AREA2.RSC",
+      "size_bytes": 6787676,
+      "sha256": "2ccdf69a6678c9ba1b4d40c6ff60620fff1944d2a995c4a52fb11e3b420d7039",
+      "copy": "00_SOURCE_ORIGINALS\\AREA2.RSC"
+    },
+    "PRJ": {
+      "file_name": "AREA2.PRJ",
+      "source_path": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\source\\AREA2.PRJ",
+      "size_bytes": 2091,
+      "sha256": "7d906f36302520d07dd3f443ff0a50c78f9711ac940656f2e80b219677b1e32a",
+      "copy": "00_SOURCE_ORIGINALS\\AREA2.PRJ"
+    },
+    "GRP": {
+      "file_name": "AREA2.GRP",
+      "source_path": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\FILES\\AREA2_Basmachee_Rocks_EngineScale_PRJ_GRP\\source\\AREA2.GRP",
+      "size_bytes": 285452,
+      "sha256": "056e79fe9de68ae6bc047c2be2344775e4383d952d06d5ed25133c1b6076e29b",
+      "copy": "00_SOURCE_ORIGINALS\\AREA2.GRP"
+    }
+  },
+  "checks": {
+    "map_size_bytes": 2228224,
+    "map_parse_warnings": [],
+    "rsc_texture_count": 68,
+    "rsc_model_count": 22,
+    "rsc_parsed_to_eof": true,
+    "prj_object_count_matches_rsc": true,
+    "grp_layout_status": "PASS_KNOWN_AREA2_GRP_V1_LAYOUT",
+    "grp_original_preserved": true
+  },
+  "upload_guidance": "Upload this extraction folder to a PRIVATE GitHub repository unless you have redistribution rights for the original game binaries/textures/models/sounds."
+}

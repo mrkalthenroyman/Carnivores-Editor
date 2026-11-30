@@ -1,0 +1,16 @@
+﻿index,name,additional_embedded_strings,texture_indices_1_based,resolved_texture_names,offset
+0,sand_to_grass,,"5,4,7,2,3",GRAS1 | SEND_T~3 | SAND52 | sand2 | SEND_T~2,284428
+1,grass_to_rock,,"4,11,8,9,10",SEND_T~3 | GRASS_~6 | SEND_T~1 | GRASS_~4 | GRASS_~5,284460
+2,rock_to_send,,"11,5,12,13,14",GRASS_~6 | GRAS1 | ROCK1 | A2A | A2B,284492
+3,ERROR,o_send,"11,5,12,13,14",GRASS_~6 | GRAS1 | ROCK1 | A2A | A2B,284524
+4,stone_to_send,,"18,5,19,20,21",A3C | GRAS1 | STONE2_5 | STONE_~1 | STONE_~2,284556
+5,rock_to_stone,,"11,18,22,23,24",GRASS_~6 | A3C | STONE_~3 | rock_t~1 | rock_t~2,284588
+6,grass_to_road,,"25,4,26,27,28",rock_t~3 | SEND_T~3 | er43 | grass_~7 | grass_~8,284620
+7,ERROR1,ter,"5,30,33,34,35",GRAS1 | SAND52_1 | sand_w2e | SEND_WB | SEND_WC,284652
+8,ground_to_sand,,"25,5,40,41,42",rock_t~3 | GRAS1 | send_we | ground~1 | ground~2,284684
+9,stone_to_grass,,"18,4,43,44,45",A3C | SEND_T~3 | ground~3 | stone_~1 | stone_~2,284716
+10,rock_to_road,,"11,25,46,47,48",GRASS_~6 | rock_t~3 | stone_~3 | rock_t~4 | rock_t~5,284748
+11,Darkst_TO_LIGHT,,"52,51,53,54,55",r1b | r1a | R1B_1 | DARKST~1 | DARKST~2,284780
+12,Lightst_to_dark,,"56,51,57,58,59",DARKST~3 | r1a | r1b_2 | lights~1 | lights~2,284812
+13,stone1_3_to_ROCK1,,"60,11,61,62,63",lights~3 | GRASS_~6 | stone1_3 | stone1_3_to_ROA | stone1_3_to_ROB,284844
+14,r3c_to_GRAS1,,"64,4,65,66,67",stone1_3_to_ROC | SEND_T~3 | r3c | gras2_to_GRAS1A | gras2_to_GRAS1B,284876

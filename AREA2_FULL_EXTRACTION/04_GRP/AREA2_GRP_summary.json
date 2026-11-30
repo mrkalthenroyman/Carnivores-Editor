@@ -1,0 +1,649 @@
+{
+  "source_file": "AREA2.GRP",
+  "source_size_bytes": 285452,
+  "sha256": "056e79fe9de68ae6bc047c2be2344775e4383d952d06d5ed25133c1b6076e29b",
+  "header": {
+    "version": 1,
+    "texture_group_count": 1,
+    "transitive_texture_group_count": 15
+  },
+  "layout_status": "PASS_KNOWN_AREA2_GRP_V1_LAYOUT",
+  "texture_group_region": {
+    "name": "groupe 1",
+    "region_start": 0,
+    "region_end_exclusive": 144512,
+    "level_count_field_at_offset_44": 4,
+    "note": "The complete region is exported byte-for-byte; the undocumented level payload is not reinterpreted here."
+  },
+  "object_group_region": {
+    "name": "groupe1",
+    "region_start": 144512,
+    "region_end_exclusive": 284428,
+    "object_reference_count": 6,
+    "object_reference_count_offset": 144564,
+    "object_reference_array_offset": 144598,
+    "object_references": [
+      {
+        "object_id_zero_based": 3,
+        "prj_object_index_1_based": 4,
+        "name": "palm2d"
+      },
+      {
+        "object_id_zero_based": 4,
+        "prj_object_index_1_based": 5,
+        "name": "Palm4b"
+      },
+      {
+        "object_id_zero_based": 8,
+        "prj_object_index_1_based": 9,
+        "name": "gbush2b"
+      },
+      {
+        "object_id_zero_based": 9,
+        "prj_object_index_1_based": 10,
+        "name": "pbush1"
+      },
+      {
+        "object_id_zero_based": 14,
+        "prj_object_index_1_based": 15,
+        "name": "bush4c"
+      },
+      {
+        "object_id_zero_based": 0,
+        "prj_object_index_1_based": 1,
+        "name": "palm1f"
+      }
+    ],
+    "object_references_valid": true,
+    "note": "The complete region is exported byte-for-byte; only the verified object reference count and byte array are decoded."
+  },
+  "transitive_texture_groups": [
+    {
+      "index": 0,
+      "offset": 284428,
+      "name": "sand_to_grass",
+      "additional_embedded_strings": [],
+      "texture_indices_1_based": [
+        5,
+        4,
+        7,
+        2,
+        3
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 5,
+          "name": "GRAS1"
+        },
+        {
+          "texture_index": 4,
+          "name": "SEND_T~3"
+        },
+        {
+          "texture_index": 7,
+          "name": "SAND52"
+        },
+        {
+          "texture_index": 2,
+          "name": "sand2"
+        },
+        {
+          "texture_index": 3,
+          "name": "SEND_T~2"
+        }
+      ],
+      "raw_record_hex": "73 61 6e 64 5f 74 6f 5f 67 72 61 73 73 00 ff ff ff ff ff ff ff ff ff ff ff ff ff 05 04 07 02 03"
+    },
+    {
+      "index": 1,
+      "offset": 284460,
+      "name": "grass_to_rock",
+      "additional_embedded_strings": [],
+      "texture_indices_1_based": [
+        4,
+        11,
+        8,
+        9,
+        10
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 4,
+          "name": "SEND_T~3"
+        },
+        {
+          "texture_index": 11,
+          "name": "GRASS_~6"
+        },
+        {
+          "texture_index": 8,
+          "name": "SEND_T~1"
+        },
+        {
+          "texture_index": 9,
+          "name": "GRASS_~4"
+        },
+        {
+          "texture_index": 10,
+          "name": "GRASS_~5"
+        }
+      ],
+      "raw_record_hex": "67 72 61 73 73 5f 74 6f 5f 72 6f 63 6b 00 ff ff ff ff ff ff ff ff ff ff ff ff ff 04 0b 08 09 0a"
+    },
+    {
+      "index": 2,
+      "offset": 284492,
+      "name": "rock_to_send",
+      "additional_embedded_strings": [],
+      "texture_indices_1_based": [
+        11,
+        5,
+        12,
+        13,
+        14
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 11,
+          "name": "GRASS_~6"
+        },
+        {
+          "texture_index": 5,
+          "name": "GRAS1"
+        },
+        {
+          "texture_index": 12,
+          "name": "ROCK1"
+        },
+        {
+          "texture_index": 13,
+          "name": "A2A"
+        },
+        {
+          "texture_index": 14,
+          "name": "A2B"
+        }
+      ],
+      "raw_record_hex": "72 6f 63 6b 5f 74 6f 5f 73 65 6e 64 00 00 ff ff ff ff ff ff ff ff ff ff ff ff ff 0b 05 0c 0d 0e"
+    },
+    {
+      "index": 3,
+      "offset": 284524,
+      "name": "ERROR",
+      "additional_embedded_strings": [
+        "o_send"
+      ],
+      "texture_indices_1_based": [
+        11,
+        5,
+        12,
+        13,
+        14
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 11,
+          "name": "GRASS_~6"
+        },
+        {
+          "texture_index": 5,
+          "name": "GRAS1"
+        },
+        {
+          "texture_index": 12,
+          "name": "ROCK1"
+        },
+        {
+          "texture_index": 13,
+          "name": "A2A"
+        },
+        {
+          "texture_index": 14,
+          "name": "A2B"
+        }
+      ],
+      "raw_record_hex": "45 52 52 4f 52 00 6f 5f 73 65 6e 64 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff 0b 05 0c 0d 0e"
+    },
+    {
+      "index": 4,
+      "offset": 284556,
+      "name": "stone_to_send",
+      "additional_embedded_strings": [],
+      "texture_indices_1_based": [
+        18,
+        5,
+        19,
+        20,
+        21
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 18,
+          "name": "A3C"
+        },
+        {
+          "texture_index": 5,
+          "name": "GRAS1"
+        },
+        {
+          "texture_index": 19,
+          "name": "STONE2_5"
+        },
+        {
+          "texture_index": 20,
+          "name": "STONE_~1"
+        },
+        {
+          "texture_index": 21,
+          "name": "STONE_~2"
+        }
+      ],
+      "raw_record_hex": "73 74 6f 6e 65 5f 74 6f 5f 73 65 6e 64 00 ff ff ff ff ff ff ff ff ff ff ff ff ff 12 05 13 14 15"
+    },
+    {
+      "index": 5,
+      "offset": 284588,
+      "name": "rock_to_stone",
+      "additional_embedded_strings": [],
+      "texture_indices_1_based": [
+        11,
+        18,
+        22,
+        23,
+        24
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 11,
+          "name": "GRASS_~6"
+        },
+        {
+          "texture_index": 18,
+          "name": "A3C"
+        },
+        {
+          "texture_index": 22,
+          "name": "STONE_~3"
+        },
+        {
+          "texture_index": 23,
+          "name": "rock_t~1"
+        },
+        {
+          "texture_index": 24,
+          "name": "rock_t~2"
+        }
+      ],
+      "raw_record_hex": "72 6f 63 6b 5f 74 6f 5f 73 74 6f 6e 65 00 ff ff ff ff ff ff ff ff ff ff ff ff ff 0b 12 16 17 18"
+    },
+    {
+      "index": 6,
+      "offset": 284620,
+      "name": "grass_to_road",
+      "additional_embedded_strings": [],
+      "texture_indices_1_based": [
+        25,
+        4,
+        26,
+        27,
+        28
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 25,
+          "name": "rock_t~3"
+        },
+        {
+          "texture_index": 4,
+          "name": "SEND_T~3"
+        },
+        {
+          "texture_index": 26,
+          "name": "er43"
+        },
+        {
+          "texture_index": 27,
+          "name": "grass_~7"
+        },
+        {
+          "texture_index": 28,
+          "name": "grass_~8"
+        }
+      ],
+      "raw_record_hex": "67 72 61 73 73 5f 74 6f 5f 72 6f 61 64 00 ff ff ff ff ff ff ff ff ff ff ff ff ff 19 04 1a 1b 1c"
+    },
+    {
+      "index": 7,
+      "offset": 284652,
+      "name": "ERROR1",
+      "additional_embedded_strings": [
+        "ter"
+      ],
+      "texture_indices_1_based": [
+        5,
+        30,
+        33,
+        34,
+        35
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 5,
+          "name": "GRAS1"
+        },
+        {
+          "texture_index": 30,
+          "name": "SAND52_1"
+        },
+        {
+          "texture_index": 33,
+          "name": "sand_w2e"
+        },
+        {
+          "texture_index": 34,
+          "name": "SEND_WB"
+        },
+        {
+          "texture_index": 35,
+          "name": "SEND_WC"
+        }
+      ],
+      "raw_record_hex": "45 52 52 4f 52 31 00 74 65 72 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff 05 1e 21 22 23"
+    },
+    {
+      "index": 8,
+      "offset": 284684,
+      "name": "ground_to_sand",
+      "additional_embedded_strings": [],
+      "texture_indices_1_based": [
+        25,
+        5,
+        40,
+        41,
+        42
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 25,
+          "name": "rock_t~3"
+        },
+        {
+          "texture_index": 5,
+          "name": "GRAS1"
+        },
+        {
+          "texture_index": 40,
+          "name": "send_we"
+        },
+        {
+          "texture_index": 41,
+          "name": "ground~1"
+        },
+        {
+          "texture_index": 42,
+          "name": "ground~2"
+        }
+      ],
+      "raw_record_hex": "67 72 6f 75 6e 64 5f 74 6f 5f 73 61 6e 64 00 ff ff ff ff ff ff ff ff ff ff ff ff 19 05 28 29 2a"
+    },
+    {
+      "index": 9,
+      "offset": 284716,
+      "name": "stone_to_grass",
+      "additional_embedded_strings": [],
+      "texture_indices_1_based": [
+        18,
+        4,
+        43,
+        44,
+        45
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 18,
+          "name": "A3C"
+        },
+        {
+          "texture_index": 4,
+          "name": "SEND_T~3"
+        },
+        {
+          "texture_index": 43,
+          "name": "ground~3"
+        },
+        {
+          "texture_index": 44,
+          "name": "stone_~1"
+        },
+        {
+          "texture_index": 45,
+          "name": "stone_~2"
+        }
+      ],
+      "raw_record_hex": "73 74 6f 6e 65 5f 74 6f 5f 67 72 61 73 73 00 ff ff ff ff ff ff ff ff ff ff ff ff 12 04 2b 2c 2d"
+    },
+    {
+      "index": 10,
+      "offset": 284748,
+      "name": "rock_to_road",
+      "additional_embedded_strings": [],
+      "texture_indices_1_based": [
+        11,
+        25,
+        46,
+        47,
+        48
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 11,
+          "name": "GRASS_~6"
+        },
+        {
+          "texture_index": 25,
+          "name": "rock_t~3"
+        },
+        {
+          "texture_index": 46,
+          "name": "stone_~3"
+        },
+        {
+          "texture_index": 47,
+          "name": "rock_t~4"
+        },
+        {
+          "texture_index": 48,
+          "name": "rock_t~5"
+        }
+      ],
+      "raw_record_hex": "72 6f 63 6b 5f 74 6f 5f 72 6f 61 64 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff 0b 19 2e 2f 30"
+    },
+    {
+      "index": 11,
+      "offset": 284780,
+      "name": "Darkst_TO_LIGHT",
+      "additional_embedded_strings": [],
+      "texture_indices_1_based": [
+        52,
+        51,
+        53,
+        54,
+        55
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 52,
+          "name": "r1b"
+        },
+        {
+          "texture_index": 51,
+          "name": "r1a"
+        },
+        {
+          "texture_index": 53,
+          "name": "R1B_1"
+        },
+        {
+          "texture_index": 54,
+          "name": "DARKST~1"
+        },
+        {
+          "texture_index": 55,
+          "name": "DARKST~2"
+        }
+      ],
+      "raw_record_hex": "44 61 72 6b 73 74 5f 54 4f 5f 4c 49 47 48 54 00 ff ff ff ff ff ff ff ff ff ff ff 34 33 35 36 37"
+    },
+    {
+      "index": 12,
+      "offset": 284812,
+      "name": "Lightst_to_dark",
+      "additional_embedded_strings": [],
+      "texture_indices_1_based": [
+        56,
+        51,
+        57,
+        58,
+        59
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 56,
+          "name": "DARKST~3"
+        },
+        {
+          "texture_index": 51,
+          "name": "r1a"
+        },
+        {
+          "texture_index": 57,
+          "name": "r1b_2"
+        },
+        {
+          "texture_index": 58,
+          "name": "lights~1"
+        },
+        {
+          "texture_index": 59,
+          "name": "lights~2"
+        }
+      ],
+      "raw_record_hex": "4c 69 67 68 74 73 74 5f 74 6f 5f 64 61 72 6b 00 ff ff ff ff ff ff ff ff ff ff ff 38 33 39 3a 3b"
+    },
+    {
+      "index": 13,
+      "offset": 284844,
+      "name": "stone1_3_to_ROCK1",
+      "additional_embedded_strings": [],
+      "texture_indices_1_based": [
+        60,
+        11,
+        61,
+        62,
+        63
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 60,
+          "name": "lights~3"
+        },
+        {
+          "texture_index": 11,
+          "name": "GRASS_~6"
+        },
+        {
+          "texture_index": 61,
+          "name": "stone1_3"
+        },
+        {
+          "texture_index": 62,
+          "name": "stone1_3_to_ROA"
+        },
+        {
+          "texture_index": 63,
+          "name": "stone1_3_to_ROB"
+        }
+      ],
+      "raw_record_hex": "73 74 6f 6e 65 31 5f 33 5f 74 6f 5f 52 4f 43 4b 31 00 ff ff ff ff ff ff ff ff ff 3c 0b 3d 3e 3f"
+    },
+    {
+      "index": 14,
+      "offset": 284876,
+      "name": "r3c_to_GRAS1",
+      "additional_embedded_strings": [],
+      "texture_indices_1_based": [
+        64,
+        4,
+        65,
+        66,
+        67
+      ],
+      "resolved_textures": [
+        {
+          "texture_index": 64,
+          "name": "stone1_3_to_ROC"
+        },
+        {
+          "texture_index": 4,
+          "name": "SEND_T~3"
+        },
+        {
+          "texture_index": 65,
+          "name": "r3c"
+        },
+        {
+          "texture_index": 66,
+          "name": "gras2_to_GRAS1A"
+        },
+        {
+          "texture_index": 67,
+          "name": "gras2_to_GRAS1B"
+        }
+      ],
+      "raw_record_hex": "72 33 63 5f 74 6f 5f 47 52 41 53 31 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff 40 04 41 42 43"
+    }
+  ],
+  "trailing_padding": {
+    "bytes": 544,
+    "all_0xFF": true
+  },
+  "extracted_regions": [
+    {
+      "file": "AREA2_GRP_texture_group_region.bin",
+      "start_offset": 0,
+      "end_offset_exclusive": 144512,
+      "size_bytes": 144512,
+      "sha256": "884b4a25ba028d825e0594a6ec82b863922c874452e4be7f984b566ee3d1db06"
+    },
+    {
+      "file": "AREA2_GRP_object_group_region.bin",
+      "start_offset": 144512,
+      "end_offset_exclusive": 284428,
+      "size_bytes": 139916,
+      "sha256": "d7a668261e39da8fecb7525a3ea5189538d1b2c42d23cdfd25519111ae336605"
+    },
+    {
+      "file": "AREA2_GRP_transitive_texture_groups.bin",
+      "start_offset": 284428,
+      "end_offset_exclusive": 284908,
+      "size_bytes": 480,
+      "sha256": "21855990b3ad95073c93b9bc152e162a798996a48af77f14e8b6bd8301b2fb3e"
+    },
+    {
+      "file": "AREA2_GRP_trailing_padding.bin",
+      "start_offset": 284908,
+      "end_offset_exclusive": 285452,
+      "size_bytes": 544,
+      "sha256": "af71f904a725ecb2d9bae2414f79a793539f38f39a6bbf14da7be38a8b49f683"
+    }
+  ],
+  "outputs": [
+    "AREA2_GRP_transitive_texture_groups.csv",
+    "AREA2_GRP_texture_group_region.bin",
+    "AREA2_GRP_object_group_region.bin",
+    "AREA2_GRP_transitive_texture_groups.bin",
+    "AREA2_GRP_trailing_padding.bin",
+    "AREA2_GRP_summary.json",
+    "AREA2_GRP_full_binary_copy.bin"
+  ]
+}
