@@ -1,0 +1,4 @@
+﻿"AmbientIndex","PayloadBytes","MapCells","MapUse","RandomSfxCount","RandomSoundIndices","RandomDataFile"
+"0","248832","37235","USED_BY_MAP","8","0;1;2;3;4;5;6;7","AmbientSound_000_RandomData.bin"
+"1","347664","27817","USED_BY_MAP","3","5;6;7","AmbientSound_001_RandomData.bin"
+"2","364416","484","USED_BY_MAP","3","5;6;7","AmbientSound_002_RandomData.bin"

@@ -1,0 +1,12 @@
+﻿kind,index_0_based,source_payload,wav_file,payload_bytes,duration_seconds,format
+RandomSound,0,03_RSC\tail_resources\RandomSound_000.bin,AREA_SOUND_WAV\Random\RandomSound_000.wav,173568,3.936,"PCM signed 16-bit little-endian, mono, 22050 Hz"
+RandomSound,1,03_RSC\tail_resources\RandomSound_001.bin,AREA_SOUND_WAV\Random\RandomSound_001.wav,69376,1.573,"PCM signed 16-bit little-endian, mono, 22050 Hz"
+RandomSound,2,03_RSC\tail_resources\RandomSound_002.bin,AREA_SOUND_WAV\Random\RandomSound_002.wav,163328,3.704,"PCM signed 16-bit little-endian, mono, 22050 Hz"
+RandomSound,3,03_RSC\tail_resources\RandomSound_003.bin,AREA_SOUND_WAV\Random\RandomSound_003.wav,148480,3.367,"PCM signed 16-bit little-endian, mono, 22050 Hz"
+RandomSound,4,03_RSC\tail_resources\RandomSound_004.bin,AREA_SOUND_WAV\Random\RandomSound_004.wav,109568,2.485,"PCM signed 16-bit little-endian, mono, 22050 Hz"
+RandomSound,5,03_RSC\tail_resources\RandomSound_005.bin,AREA_SOUND_WAV\Random\RandomSound_005.wav,129792,2.943,"PCM signed 16-bit little-endian, mono, 22050 Hz"
+RandomSound,6,03_RSC\tail_resources\RandomSound_006.bin,AREA_SOUND_WAV\Random\RandomSound_006.wav,109680,2.487,"PCM signed 16-bit little-endian, mono, 22050 Hz"
+RandomSound,7,03_RSC\tail_resources\RandomSound_007.bin,AREA_SOUND_WAV\Random\RandomSound_007.wav,203776,4.621,"PCM signed 16-bit little-endian, mono, 22050 Hz"
+AmbientSound,0,03_RSC\tail_resources\AmbientSound_000.bin,AREA_SOUND_WAV\Ambient\AmbientSound_000.wav,248832,5.642,"PCM signed 16-bit little-endian, mono, 22050 Hz"
+AmbientSound,1,03_RSC\tail_resources\AmbientSound_001.bin,AREA_SOUND_WAV\Ambient\AmbientSound_001.wav,347664,7.884,"PCM signed 16-bit little-endian, mono, 22050 Hz"
+AmbientSound,2,03_RSC\tail_resources\AmbientSound_002.bin,AREA_SOUND_WAV\Ambient\AmbientSound_002.wav,364416,8.263,"PCM signed 16-bit little-endian, mono, 22050 Hz"
