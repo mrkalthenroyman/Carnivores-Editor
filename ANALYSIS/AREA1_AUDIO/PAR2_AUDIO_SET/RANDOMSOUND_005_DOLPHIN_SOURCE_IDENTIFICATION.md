@@ -69,3 +69,43 @@ https://soundeffects.fandom.com/wiki/Sound_Ideas,_ANIMAL,_CALL_-_MOURNFUL_CRY_OR
 The sound is not an actual dinosaur and is not evidence of a creature literally caught in sand. It is most likely a recorded dolphin vocalization transformed into a low, mournful creature call for use in dinosaur/creature sound design. The developers then used a short excerpt or edited version as an ambient sound in Carnivores.
 
 The exact equality between `RandomSound_005` and the specific source track `JUR01-27-01` remains a high-confidence working identification based on the user's listening match and the community-maintained usage index, but should be upgraded to confirmed only after direct waveform comparison against a licensed preview/original source file.
+
+
+## Clarification added after user review — strict separation from RandomSound_007
+
+This note is exclusively about **AREA1 `RandomSound_005`** (resource label `b_CaughtinSand1`). It must not be conflated with `RandomSound_007`, which is a separate ambient sample and remains under independent Parasaurolophus-related investigation.
+
+## Is it designed for a particular dinosaur?
+
+No specific dinosaur species is named for `JUR01-27-01` in Sound Ideas' official Jurassic Dinosaurs catalogue. The official catalogue labels it only `ANIMAL, CALL — MOURNFUL CRY OR WAIL`, catalogue code `JUR01-27-01`, duration 5 seconds. The official collection description says the library contains versatile effects for exotic animals, prehistoric creatures, aliens and other fictional beings; some animal recordings were transformed into creature sounds.
+
+Official sources:
+- Catalogue row: https://portal.sound-ideas.com/Files/SpecificationFile/Jurassic_Dinosaurs_Sound_Effects_Library.pdf
+- Collection description: https://portal.sound-ideas.com/Product/478/Jurassic-Dinosaurs-Sound-Effects-Library
+
+The game-side resource name `b_CaughtinSand1` is not a species attribution. In AREA1, `RandomSound_005` is selected as an ambient random sound; the ambient system does not bind it to a dinosaur actor or species.
+
+## Listening references: dolphin original vs processed creature version
+
+**Original dolphin recording (before creature processing):**
+- Lucasfilm Sound Effects Library track `LF01-71`
+- Title: `DOLPHIN — VARIOUS, SEPARATE CRIES W/WAVE, ANIMAL`
+- Official track-list duration: 1:01.
+- Community sound-effects index includes an audio sample page:
+  https://soundeffects.fandom.com/wiki/File:Sound_Ideas,_DOLPHIN_-_VARIOUS,_SEPARATE_CRIES_WWAVE,_ANIMAL.ogg
+
+**Processed Jurassic Dinosaurs version:**
+- Sound Ideas track `JUR01-27-01`
+- Title: `ANIMAL, CALL — MOURNFUL CRY OR WAIL`
+- Official catalogue duration: 0:05.
+- User-identified section (1:03–1:06) in:
+  https://www.youtube.com/watch?v=lpK42GDWuiE&t=63s
+
+The YouTube uploader attributes the raw source to a bottlenose dolphin cry recorded at Skywalker Sound, then slowed and pitch-lowered by approximately 20 times. This processing note is uploader-provided, not a Sound Ideas technical note.
+
+The raw Lucasfilm track is a collection of several separate dolphin cries with wave ambience, not an isolated single fifth cry. Community references associate the Jurassic Dinosaurs wail variants with individual cries from this longer track; exact raw-source timestamp for the user's identified excerpt has not been independently established here.
+
+## Attribution confidence
+- Strong working identification: `RandomSound_005` corresponds to the processed `MOURNFUL CRY OR WAIL 01` sound, based on the user's direct listening identification at 1:03–1:06 and the community source catalogue's use listing for Carnivores (1998).
+- Original animal source: dolphin recording, according to the uploader and the underlying Lucasfilm catalog track.
+- Specific dinosaur intended: **not documented**; do not assign Parasaurolophus, Stegosaurus or another named species without new primary evidence.
