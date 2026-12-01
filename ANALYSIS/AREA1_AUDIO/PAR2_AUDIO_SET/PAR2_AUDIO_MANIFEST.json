@@ -1,0 +1,199 @@
+{
+  "extraction_format_version": 1,
+  "source": {
+    "repository": "mrkalthenroyman/Carnivores-Editor",
+    "branch": "Huntdat-الخاص-بلعبة-Carnivores-1998",
+    "commit": "73b234ab3c1d9424fd8c3e0613a372a65cc9a589",
+    "path": "PAR2.CAR",
+    "blob_sha": "1eecc9a34e84c8509a08639e9520a1b9fc98bf65",
+    "byte_length": 854986
+  },
+  "car_header": {
+    "model_name": "Par2",
+    "animation_count": 6,
+    "sound_count": 6,
+    "vertex_count": 332,
+    "face_count": 660,
+    "texture_size_bytes": 130048
+  },
+  "audio_format": {
+    "container": "WAV/RIFF",
+    "encoding": "PCM",
+    "signed": true,
+    "sample_rate_hz": 22050,
+    "channels": 1,
+    "bits_per_sample": 16,
+    "endianness": "little-endian"
+  },
+  "animations": [
+    {
+      "index": 0,
+      "name": "Par_wlk",
+      "frames_per_second": 12,
+      "frames": 15,
+      "duration_seconds": 1.25
+    },
+    {
+      "index": 1,
+      "name": "Par_run1",
+      "frames_per_second": 22,
+      "frames": 15,
+      "duration_seconds": 0.681818
+    },
+    {
+      "index": 2,
+      "name": "Par_idle1",
+      "frames_per_second": 20,
+      "frames": 16,
+      "duration_seconds": 0.8
+    },
+    {
+      "index": 3,
+      "name": "Par_idle2",
+      "frames_per_second": 10,
+      "frames": 36,
+      "duration_seconds": 3.6
+    },
+    {
+      "index": 4,
+      "name": "Par_die",
+      "frames_per_second": 20,
+      "frames": 33,
+      "duration_seconds": 1.65
+    },
+    {
+      "index": 5,
+      "name": "Par_slp",
+      "frames_per_second": 5,
+      "frames": 16,
+      "duration_seconds": 3.2
+    }
+  ],
+  "embedded_sfx": [
+    {
+      "index": 0,
+      "name": "Para_die2",
+      "byte_length": 65920,
+      "duration_seconds": 1.494785
+    },
+    {
+      "index": 1,
+      "name": "Para_wlk2",
+      "byte_length": 27904,
+      "duration_seconds": 0.632744
+    },
+    {
+      "index": 2,
+      "name": "Para_run",
+      "byte_length": 34624,
+      "duration_seconds": 0.785125
+    },
+    {
+      "index": 3,
+      "name": "Mosh_idle1",
+      "byte_length": 23488,
+      "duration_seconds": 0.532608
+    },
+    {
+      "index": 4,
+      "name": "Para_idle2",
+      "byte_length": 136320,
+      "duration_seconds": 3.091156
+    },
+    {
+      "index": 5,
+      "name": "Type3_sleeep2quiet",
+      "byte_length": 127414,
+      "duration_seconds": 2.889206
+    }
+  ],
+  "anifx_offset": 854730,
+  "anifx_64": [
+    1,
+    2,
+    3,
+    4,
+    0,
+    5,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "external_originals": [
+    {
+      "path": "ANALYSIS/AREA1_AUDIO/PAR2_AUDIO_SET/CALLS/CALL1_A.WAV",
+      "blob_sha": "2965eed4d339ec34e3c58222e787095092f67a70",
+      "source_path": "SOUNDFX/CALLS/CALL1_A.WAV"
+    },
+    {
+      "path": "ANALYSIS/AREA1_AUDIO/PAR2_AUDIO_SET/CALLS/CALL1_B.WAV",
+      "blob_sha": "065305b96f625bde8ccc5f0d5bd7732efb013bdd",
+      "source_path": "SOUNDFX/CALLS/CALL1_B.WAV"
+    },
+    {
+      "path": "ANALYSIS/AREA1_AUDIO/PAR2_AUDIO_SET/CALLS/CALL1_C.WAV",
+      "blob_sha": "dae20df39e9cb6b7680b97b26f3f53a1f5b7b537",
+      "source_path": "SOUNDFX/CALLS/CALL1_C.WAV"
+    },
+    {
+      "path": "ANALYSIS/AREA1_AUDIO/PAR2_AUDIO_SET/REFERENCE/RandomSound_007.wav",
+      "blob_sha": "b97b8d522212b2ef97a85c611860c074e870781b",
+      "source_path": "AREA_SOUND_WAV/Random/RandomSound_007.wav"
+    }
+  ]
+}
