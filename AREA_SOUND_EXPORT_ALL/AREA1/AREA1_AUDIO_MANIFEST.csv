@@ -1,0 +1,12 @@
+﻿area,kind,index_0_based,prj_number_1_based,resource_name_exact,payload_bytes,sample_rate_hz,channels,bits_per_sample,duration_seconds,sha256_pcm,wav_file,rsc_file,prj_file,active_random_reference_count,ambient_volume
+AREA1,Random,0,1,a_criket1,173568,22050,1,16,3.935782,e6e136918fc0962b18fc187a814593ca24a5230301a922a1ac8558b7c743e6c8,AREA1\Random\RandomSound_000__a_criket1.wav,AREA1.RSC,AREA1.PRJ,,
+AREA1,Random,1,2,a_criket4d,69376,22050,1,16,1.573152,4fb5e174705b5d1e614c0bc7ef5b82fceb50fdd6e7f7d1695cc180cf101d3ea0,AREA1\Random\RandomSound_001__a_criket4d.wav,AREA1.RSC,AREA1.PRJ,,
+AREA1,Random,2,3,a_criket5,163328,22050,1,16,3.703583,60f041135f5c38b3f103bb06c4865c0294091e4863174e5afe480c1f1f5c6e2a,AREA1\Random\RandomSound_002__a_criket5.wav,AREA1.RSC,AREA1.PRJ,,
+AREA1,Random,3,4,a_criket6,148480,22050,1,16,3.366893,5b110fb42b335af193a026fffe982e6ba8d3613b37972dff6bfc8993ec06f088,AREA1\Random\RandomSound_003__a_criket6.wav,AREA1.RSC,AREA1.PRJ,,
+AREA1,Random,4,5,a_criket7,109568,22050,1,16,2.484535,fa5ab6b3a4d5ecc9fbb25ec676f57cb52b5cd8c2f8ca3592de1a70ee3dd7d4a9,AREA1\Random\RandomSound_004__a_criket7.wav,AREA1.RSC,AREA1.PRJ,,
+AREA1,Random,5,6,b_CaughtinSand1,129792,22050,1,16,2.943129,3027416650e8e6bcd2144858e158f5f525bd0755aa43a7ea6d6e00fcce420940,AREA1\Random\RandomSound_005__b_CaughtinSand1.wav,AREA1.RSC,AREA1.PRJ,,
+AREA1,Random,6,7,b_distant_trexCall,109680,22050,1,16,2.487075,d2d60ff9725dc2a1233636ba3a86346b5bcb0480c6547fdd0107f289d6df866f,AREA1\Random\RandomSound_006__b_distant_trexCall.wav,AREA1.RSC,AREA1.PRJ,,
+AREA1,Random,7,8,b_distant_trumpet,203776,22050,1,16,4.620771,d7306657e64ec0339c7ae64c3332a06bfb1902d9331fb1500d3befe3bfaa1b81,AREA1\Random\RandomSound_007__b_distant_trumpet.wav,AREA1.RSC,AREA1.PRJ,,
+AREA1,Ambient,0,1,a_jungle5,248832,22050,1,16,5.642449,e3fe36d20a1d56ea711e10296dda92143f21696a0d52f978772c130c48acc083,AREA1\Ambient\AmbientSound_000__a_jungle5.wav,AREA1.RSC,AREA1.PRJ,8,20
+AREA1,Ambient,1,2,a_water_sea,347664,22050,1,16,7.883537,d67f664454b830d24035bcf0889d634063fc9178983d51514110ecf316cf350f,AREA1\Ambient\AmbientSound_001__a_water_sea.wav,AREA1.RSC,AREA1.PRJ,3,128
+AREA1,Ambient,2,3,a_water_lake,364416,22050,1,16,8.263401,cd2ad130b86d57f850a760f9c337532dc3e9c78fc23be6e0a328b1da47ab61cc,AREA1\Ambient\AmbientSound_002__a_water_lake.wav,AREA1.RSC,AREA1.PRJ,3,128

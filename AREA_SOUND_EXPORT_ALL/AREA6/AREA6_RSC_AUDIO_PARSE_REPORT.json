@@ -1,0 +1,102 @@
+{
+  "rsc_size": 6809048,
+  "texture_count": 43,
+  "model_count": 6,
+  "fog_count": 2,
+  "random_count": 6,
+  "ambient_count": 4,
+  "audio_end_offset": 6809048,
+  "trailing_bytes": 0,
+  "area": "AREA6",
+  "rsc_file": "AREA6.RSC",
+  "prj_file": "AREA6.PRJ",
+  "prj_random_count": 6,
+  "prj_ambient_count": 4,
+  "random_names": {
+    "1": "crickets1",
+    "2": "a_sand_short",
+    "3": "a_cricket_haha",
+    "4": "a_jung_woodpre1",
+    "5": "Wind_democdlucasart",
+    "6": "a_sand_long"
+  },
+  "ambient_names": {
+    "1": "a_jungle1-1",
+    "2": "a_water_lake",
+    "3": "Wind_Canion_Distant",
+    "4": "Wind_Canion_Distant"
+  },
+  "random_exports": [
+    {
+      "index_0_based": 0,
+      "prj_number_1_based": 1,
+      "name": "crickets1",
+      "payload_bytes": 204798
+    },
+    {
+      "index_0_based": 1,
+      "prj_number_1_based": 2,
+      "name": "a_sand_short",
+      "payload_bytes": 54016
+    },
+    {
+      "index_0_based": 2,
+      "prj_number_1_based": 3,
+      "name": "a_cricket_haha",
+      "payload_bytes": 204798
+    },
+    {
+      "index_0_based": 3,
+      "prj_number_1_based": 4,
+      "name": "a_jung_woodpre1",
+      "payload_bytes": 401408
+    },
+    {
+      "index_0_based": 4,
+      "prj_number_1_based": 5,
+      "name": "Wind_democdlucasart",
+      "payload_bytes": 206336
+    },
+    {
+      "index_0_based": 5,
+      "prj_number_1_based": 6,
+      "name": "a_sand_long",
+      "payload_bytes": 204288
+    }
+  ],
+  "ambient_exports": [
+    {
+      "index_0_based": 0,
+      "prj_number_1_based": 1,
+      "name": "a_jungle1-1",
+      "payload_bytes": 360448,
+      "RSFXCount": 2,
+      "AVolume": 255
+    },
+    {
+      "index_0_based": 1,
+      "prj_number_1_based": 2,
+      "name": "a_water_lake",
+      "payload_bytes": 364416,
+      "RSFXCount": 0,
+      "AVolume": 128
+    },
+    {
+      "index_0_based": 2,
+      "prj_number_1_based": 3,
+      "name": "Wind_Canion_Distant",
+      "payload_bytes": 1243136,
+      "RSFXCount": 2,
+      "AVolume": 200
+    },
+    {
+      "index_0_based": 3,
+      "prj_number_1_based": 4,
+      "name": "Wind_Canion_Distant",
+      "payload_bytes": 1243136,
+      "RSFXCount": 2,
+      "AVolume": 200
+    }
+  ],
+  "warnings": []
+}

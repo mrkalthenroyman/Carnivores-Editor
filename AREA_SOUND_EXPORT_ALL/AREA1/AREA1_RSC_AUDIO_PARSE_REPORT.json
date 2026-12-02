@@ -1,0 +1,107 @@
+{
+  "rsc_size": 4520404,
+  "texture_count": 40,
+  "model_count": 8,
+  "fog_count": 1,
+  "random_count": 8,
+  "ambient_count": 3,
+  "audio_end_offset": 4520404,
+  "trailing_bytes": 0,
+  "area": "AREA1",
+  "rsc_file": "AREA1.RSC",
+  "prj_file": "AREA1.PRJ",
+  "prj_random_count": 8,
+  "prj_ambient_count": 3,
+  "random_names": {
+    "1": "a_criket1",
+    "2": "a_criket4d",
+    "3": "a_criket5",
+    "4": "a_criket6",
+    "5": "a_criket7",
+    "6": "b_CaughtinSand1",
+    "7": "b_distant_trexCall",
+    "8": "b_distant_trumpet"
+  },
+  "ambient_names": {
+    "1": "a_jungle5",
+    "2": "a_water_sea",
+    "3": "a_water_lake"
+  },
+  "random_exports": [
+    {
+      "index_0_based": 0,
+      "prj_number_1_based": 1,
+      "name": "a_criket1",
+      "payload_bytes": 173568
+    },
+    {
+      "index_0_based": 1,
+      "prj_number_1_based": 2,
+      "name": "a_criket4d",
+      "payload_bytes": 69376
+    },
+    {
+      "index_0_based": 2,
+      "prj_number_1_based": 3,
+      "name": "a_criket5",
+      "payload_bytes": 163328
+    },
+    {
+      "index_0_based": 3,
+      "prj_number_1_based": 4,
+      "name": "a_criket6",
+      "payload_bytes": 148480
+    },
+    {
+      "index_0_based": 4,
+      "prj_number_1_based": 5,
+      "name": "a_criket7",
+      "payload_bytes": 109568
+    },
+    {
+      "index_0_based": 5,
+      "prj_number_1_based": 6,
+      "name": "b_CaughtinSand1",
+      "payload_bytes": 129792
+    },
+    {
+      "index_0_based": 6,
+      "prj_number_1_based": 7,
+      "name": "b_distant_trexCall",
+      "payload_bytes": 109680
+    },
+    {
+      "index_0_based": 7,
+      "prj_number_1_based": 8,
+      "name": "b_distant_trumpet",
+      "payload_bytes": 203776
+    }
+  ],
+  "ambient_exports": [
+    {
+      "index_0_based": 0,
+      "prj_number_1_based": 1,
+      "name": "a_jungle5",
+      "payload_bytes": 248832,
+      "RSFXCount": 8,
+      "AVolume": 20
+    },
+    {
+      "index_0_based": 1,
+      "prj_number_1_based": 2,
+      "name": "a_water_sea",
+      "payload_bytes": 347664,
+      "RSFXCount": 3,
+      "AVolume": 128
+    },
+    {
+      "index_0_based": 2,
+      "prj_number_1_based": 3,
+      "name": "a_water_lake",
+      "payload_bytes": 364416,
+      "RSFXCount": 3,
+      "AVolume": 128
+    }
+  ],
+  "warnings": []
+}

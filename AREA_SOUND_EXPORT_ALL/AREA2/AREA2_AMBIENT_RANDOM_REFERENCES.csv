@@ -1,0 +1,16 @@
+﻿area,ambient_index_0_based,ambient_prj_number_1_based,ambient_name,slot_0_based,random_index_0_based,random_prj_number_1_based,random_name,reference_valid,RVolume,RFreq,RTmp
+AREA2,0,1,a_jungle1-wind2,0,0,1,a_criket3dawn,True,200,5,0
+AREA2,0,1,a_jungle1-wind2,1,1,2,a_criket5,True,200,30,0
+AREA2,0,1,a_jungle1-wind2,2,2,3,a_criket7,True,200,30,0
+AREA2,0,1,a_jungle1-wind2,3,3,4,b_CaughtinSand1,True,43,30,0
+AREA2,0,1,a_jungle1-wind2,4,4,5,b_distant_trexCall,True,43,30,0
+AREA2,0,1,a_jungle1-wind2,5,5,6,b_distant_trumpet,True,43,30,0
+AREA2,1,2,a_water_sea,0,3,4,b_CaughtinSand1,True,43,10,0
+AREA2,1,2,a_water_sea,1,4,5,b_distant_trexCall,True,43,5,0
+AREA2,1,2,a_water_sea,2,5,6,b_distant_trumpet,True,43,5,0
+AREA2,2,3,a_windsand,0,3,4,b_CaughtinSand1,True,40,10,0
+AREA2,2,3,a_windsand,1,4,5,b_distant_trexCall,True,40,30,0
+AREA2,2,3,a_windsand,2,5,6,b_distant_trumpet,True,43,30,0
+AREA2,3,4,a_wind_can_1,0,3,4,b_CaughtinSand1,True,43,5,0
+AREA2,3,4,a_wind_can_1,1,4,5,b_distant_trexCall,True,43,30,0
+AREA2,3,4,a_wind_can_1,2,5,6,b_distant_trumpet,True,43,30,0

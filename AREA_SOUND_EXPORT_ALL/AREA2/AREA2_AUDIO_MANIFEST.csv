@@ -1,0 +1,11 @@
+﻿area,kind,index_0_based,prj_number_1_based,resource_name_exact,payload_bytes,sample_rate_hz,channels,bits_per_sample,duration_seconds,sha256_pcm,wav_file,rsc_file,prj_file,active_random_reference_count,ambient_volume
+AREA2,Random,0,1,a_criket3dawn,105984,22050,1,16,2.403265,cddab06a05a9fe71b7987d17346ccb9e23fced57bb7cb32c7e53fbfe39a82e52,AREA2\Random\RandomSound_000__a_criket3dawn.wav,AREA2.RSC,AREA2.PRJ,,
+AREA2,Random,1,2,a_criket5,163328,22050,1,16,3.703583,60f041135f5c38b3f103bb06c4865c0294091e4863174e5afe480c1f1f5c6e2a,AREA2\Random\RandomSound_001__a_criket5.wav,AREA2.RSC,AREA2.PRJ,,
+AREA2,Random,2,3,a_criket7,109568,22050,1,16,2.484535,fa5ab6b3a4d5ecc9fbb25ec676f57cb52b5cd8c2f8ca3592de1a70ee3dd7d4a9,AREA2\Random\RandomSound_002__a_criket7.wav,AREA2.RSC,AREA2.PRJ,,
+AREA2,Random,3,4,b_CaughtinSand1,129792,22050,1,16,2.943129,3027416650e8e6bcd2144858e158f5f525bd0755aa43a7ea6d6e00fcce420940,AREA2\Random\RandomSound_003__b_CaughtinSand1.wav,AREA2.RSC,AREA2.PRJ,,
+AREA2,Random,4,5,b_distant_trexCall,109680,22050,1,16,2.487075,d2d60ff9725dc2a1233636ba3a86346b5bcb0480c6547fdd0107f289d6df866f,AREA2\Random\RandomSound_004__b_distant_trexCall.wav,AREA2.RSC,AREA2.PRJ,,
+AREA2,Random,5,6,b_distant_trumpet,203776,22050,1,16,4.620771,d7306657e64ec0339c7ae64c3332a06bfb1902d9331fb1500d3befe3bfaa1b81,AREA2\Random\RandomSound_005__b_distant_trumpet.wav,AREA2.RSC,AREA2.PRJ,,
+AREA2,Ambient,0,1,a_jungle1-wind2,248832,22050,1,16,5.642449,c48ed4bf3c56d23f89f6e64a8cd843cab04c1f259c048803d668301ed6ca7dfe,AREA2\Ambient\AmbientSound_000__a_jungle1-wind2.wav,AREA2.RSC,AREA2.PRJ,6,96
+AREA2,Ambient,1,2,a_water_sea,347664,22050,1,16,7.883537,d67f664454b830d24035bcf0889d634063fc9178983d51514110ecf316cf350f,AREA2\Ambient\AmbientSound_001__a_water_sea.wav,AREA2.RSC,AREA2.PRJ,3,128
+AREA2,Ambient,2,3,a_windsand,344064,22050,1,16,7.801905,d3fe1f157fc941101c02320c29233a106746145cf9b15e077f49984cd0f5bca8,AREA2\Ambient\AmbientSound_002__a_windsand.wav,AREA2.RSC,AREA2.PRJ,3,20
+AREA2,Ambient,3,4,a_wind_can_1,116736,22050,1,16,2.647075,4cfdc65ba375c27d07f68ad86782cd466c5931dd6b757868854e08a0278b489d,AREA2\Ambient\AmbientSound_003__a_wind_can_1.wav,AREA2.RSC,AREA2.PRJ,3,256

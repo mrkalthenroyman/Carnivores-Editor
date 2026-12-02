@@ -1,0 +1,11 @@
+﻿area,kind,index_0_based,prj_number_1_based,resource_name_exact,payload_bytes,sample_rate_hz,channels,bits_per_sample,duration_seconds,sha256_pcm,wav_file,rsc_file,prj_file,active_random_reference_count,ambient_volume
+AREA6,Random,0,1,crickets1,204798,22050,1,16,4.643946,6d2023aad3ef91fca4b8577117275adc17b997a89164ab823097dd4822537586,AREA6\Random\RandomSound_000__crickets1.wav,AREA6.RSC,AREA6.PRJ,,
+AREA6,Random,1,2,a_sand_short,54016,22050,1,16,1.224853,1f06a66704a39884af316dd6ab0e7d450f45b33ecf7e3df3dd793a9d5e1b6131,AREA6\Random\RandomSound_001__a_sand_short.wav,AREA6.RSC,AREA6.PRJ,,
+AREA6,Random,2,3,a_cricket_haha,204798,22050,1,16,4.643946,5eb7b4780bed7c5b40e565e41d8964a53f7875720af2f6dc4e4f3beecfc4b26e,AREA6\Random\RandomSound_002__a_cricket_haha.wav,AREA6.RSC,AREA6.PRJ,,
+AREA6,Random,3,4,a_jung_woodpre1,401408,22050,1,16,9.102222,8d2308809f9f573e9e40d97359406b058fd40a31f93e02e33fcdec60705702b5,AREA6\Random\RandomSound_003__a_jung_woodpre1.wav,AREA6.RSC,AREA6.PRJ,,
+AREA6,Random,4,5,Wind_democdlucasart,206336,22050,1,16,4.678821,cdde75f5a056f62d41b76d55aa463ed01944b82cf64c9c2a4a3888459fb89675,AREA6\Random\RandomSound_004__Wind_democdlucasart.wav,AREA6.RSC,AREA6.PRJ,,
+AREA6,Random,5,6,a_sand_long,204288,22050,1,16,4.632381,7ecad88c2c39e57be07c3aa80009d267e1da5de2d38c95bd6819b1367f1e6dc1,AREA6\Random\RandomSound_005__a_sand_long.wav,AREA6.RSC,AREA6.PRJ,,
+AREA6,Ambient,0,1,a_jungle1-1,360448,22050,1,16,8.173424,105d1d82f89ae4571e1a9d947d23b0a49702a24c550998b7c8c30d17a0948395,AREA6\Ambient\AmbientSound_000__a_jungle1-1.wav,AREA6.RSC,AREA6.PRJ,2,255
+AREA6,Ambient,1,2,a_water_lake,364416,22050,1,16,8.263401,cd2ad130b86d57f850a760f9c337532dc3e9c78fc23be6e0a328b1da47ab61cc,AREA6\Ambient\AmbientSound_001__a_water_lake.wav,AREA6.RSC,AREA6.PRJ,0,128
+AREA6,Ambient,2,3,Wind_Canion_Distant,1243136,22050,1,16,28.189025,7a94402662ee8d246a0d36e5690094c599dc1cc70ef2e0339dcdec944c4950a7,AREA6\Ambient\AmbientSound_002__Wind_Canion_Distant.wav,AREA6.RSC,AREA6.PRJ,2,200
+AREA6,Ambient,3,4,Wind_Canion_Distant,1243136,22050,1,16,28.189025,7a94402662ee8d246a0d36e5690094c599dc1cc70ef2e0339dcdec944c4950a7,AREA6\Ambient\AmbientSound_003__Wind_Canion_Distant.wav,AREA6.RSC,AREA6.PRJ,2,200

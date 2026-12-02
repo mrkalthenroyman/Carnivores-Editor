@@ -1,0 +1,102 @@
+{
+  "rsc_size": 6787676,
+  "texture_count": 68,
+  "model_count": 22,
+  "fog_count": 2,
+  "random_count": 6,
+  "ambient_count": 4,
+  "audio_end_offset": 6787676,
+  "trailing_bytes": 0,
+  "area": "AREA2",
+  "rsc_file": "AREA2.RSC",
+  "prj_file": "AREA2.PRJ",
+  "prj_random_count": 6,
+  "prj_ambient_count": 4,
+  "random_names": {
+    "1": "a_criket3dawn",
+    "2": "a_criket5",
+    "3": "a_criket7",
+    "4": "b_CaughtinSand1",
+    "5": "b_distant_trexCall",
+    "6": "b_distant_trumpet"
+  },
+  "ambient_names": {
+    "1": "a_jungle1-wind2",
+    "2": "a_water_sea",
+    "3": "a_windsand",
+    "4": "a_wind_can_1"
+  },
+  "random_exports": [
+    {
+      "index_0_based": 0,
+      "prj_number_1_based": 1,
+      "name": "a_criket3dawn",
+      "payload_bytes": 105984
+    },
+    {
+      "index_0_based": 1,
+      "prj_number_1_based": 2,
+      "name": "a_criket5",
+      "payload_bytes": 163328
+    },
+    {
+      "index_0_based": 2,
+      "prj_number_1_based": 3,
+      "name": "a_criket7",
+      "payload_bytes": 109568
+    },
+    {
+      "index_0_based": 3,
+      "prj_number_1_based": 4,
+      "name": "b_CaughtinSand1",
+      "payload_bytes": 129792
+    },
+    {
+      "index_0_based": 4,
+      "prj_number_1_based": 5,
+      "name": "b_distant_trexCall",
+      "payload_bytes": 109680
+    },
+    {
+      "index_0_based": 5,
+      "prj_number_1_based": 6,
+      "name": "b_distant_trumpet",
+      "payload_bytes": 203776
+    }
+  ],
+  "ambient_exports": [
+    {
+      "index_0_based": 0,
+      "prj_number_1_based": 1,
+      "name": "a_jungle1-wind2",
+      "payload_bytes": 248832,
+      "RSFXCount": 6,
+      "AVolume": 96
+    },
+    {
+      "index_0_based": 1,
+      "prj_number_1_based": 2,
+      "name": "a_water_sea",
+      "payload_bytes": 347664,
+      "RSFXCount": 3,
+      "AVolume": 128
+    },
+    {
+      "index_0_based": 2,
+      "prj_number_1_based": 3,
+      "name": "a_windsand",
+      "payload_bytes": 344064,
+      "RSFXCount": 3,
+      "AVolume": 20
+    },
+    {
+      "index_0_based": 3,
+      "prj_number_1_based": 4,
+      "name": "a_wind_can_1",
+      "payload_bytes": 116736,
+      "RSFXCount": 3,
+      "AVolume": 256
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,137 @@
+{
+  "rsc_size": 8184760,
+  "texture_count": 95,
+  "model_count": 18,
+  "fog_count": 4,
+  "random_count": 11,
+  "ambient_count": 4,
+  "audio_end_offset": 8184760,
+  "trailing_bytes": 0,
+  "area": "AREA5",
+  "rsc_file": "AREA5.RSC",
+  "prj_file": "AREA5.PRJ",
+  "prj_random_count": 11,
+  "prj_ambient_count": 4,
+  "random_names": {
+    "1": "b_sand_long3",
+    "2": "b_rnd_bird0",
+    "3": "b_rnd_bird1",
+    "4": "a_criket1",
+    "5": "a_criket5",
+    "6": "a_criket6",
+    "7": "a_criket7",
+    "8": "a_criket2summmer",
+    "9": "b_CaughtinSand1",
+    "10": "b_distant_trexCall",
+    "11": "b_distant_trumpet"
+  },
+  "ambient_names": {
+    "1": "a_jungle5",
+    "2": "a_water_lakeANDjungle",
+    "3": "a_water_seaANDwind",
+    "4": "a_windsand"
+  },
+  "random_exports": [
+    {
+      "index_0_based": 0,
+      "prj_number_1_based": 1,
+      "name": "b_sand_long3",
+      "payload_bytes": 198656
+    },
+    {
+      "index_0_based": 1,
+      "prj_number_1_based": 2,
+      "name": "b_rnd_bird0",
+      "payload_bytes": 34688
+    },
+    {
+      "index_0_based": 2,
+      "prj_number_1_based": 3,
+      "name": "b_rnd_bird1",
+      "payload_bytes": 47232
+    },
+    {
+      "index_0_based": 3,
+      "prj_number_1_based": 4,
+      "name": "a_criket1",
+      "payload_bytes": 173568
+    },
+    {
+      "index_0_based": 4,
+      "prj_number_1_based": 5,
+      "name": "a_criket5",
+      "payload_bytes": 163328
+    },
+    {
+      "index_0_based": 5,
+      "prj_number_1_based": 6,
+      "name": "a_criket6",
+      "payload_bytes": 148480
+    },
+    {
+      "index_0_based": 6,
+      "prj_number_1_based": 7,
+      "name": "a_criket7",
+      "payload_bytes": 109568
+    },
+    {
+      "index_0_based": 7,
+      "prj_number_1_based": 8,
+      "name": "a_criket2summmer",
+      "payload_bytes": 165888
+    },
+    {
+      "index_0_based": 8,
+      "prj_number_1_based": 9,
+      "name": "b_CaughtinSand1",
+      "payload_bytes": 129792
+    },
+    {
+      "index_0_based": 9,
+      "prj_number_1_based": 10,
+      "name": "b_distant_trexCall",
+      "payload_bytes": 109680
+    },
+    {
+      "index_0_based": 10,
+      "prj_number_1_based": 11,
+      "name": "b_distant_trumpet",
+      "payload_bytes": 203776
+    }
+  ],
+  "ambient_exports": [
+    {
+      "index_0_based": 0,
+      "prj_number_1_based": 1,
+      "name": "a_jungle5",
+      "payload_bytes": 248832,
+      "RSFXCount": 10,
+      "AVolume": 40
+    },
+    {
+      "index_0_based": 1,
+      "prj_number_1_based": 2,
+      "name": "a_water_lakeANDjungle",
+      "payload_bytes": 364544,
+      "RSFXCount": 3,
+      "AVolume": 20
+    },
+    {
+      "index_0_based": 2,
+      "prj_number_1_based": 3,
+      "name": "a_water_seaANDwind",
+      "payload_bytes": 347664,
+      "RSFXCount": 3,
+      "AVolume": 20
+    },
+    {
+      "index_0_based": 3,
+      "prj_number_1_based": 4,
+      "name": "a_windsand",
+      "payload_bytes": 344064,
+      "RSFXCount": 4,
+      "AVolume": 20
+    }
+  ],
+  "warnings": []
+}

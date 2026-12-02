@@ -1,0 +1,15 @@
+﻿area,kind,index_0_based,prj_number_1_based,resource_name_exact,payload_bytes,sample_rate_hz,channels,bits_per_sample,duration_seconds,sha256_pcm,wav_file,rsc_file,prj_file,active_random_reference_count,ambient_volume
+AREA3,Random,0,1,a_lava_rnd_2buble,39552,22050,1,16,0.896871,4422b112b5a642afecd592cacee155e24c5fc697e75640ed5960347ef0b00a6a,AREA3\Random\RandomSound_000__a_lava_rnd_2buble.wav,AREA3.RSC,AREA3.PRJ,,
+AREA3,Random,1,2,a_lava_rnd_bubleSeq,31616,22050,1,16,0.716916,ae35ec6a56797bbcfe3e02887baccc46385ee258109ebfb13c10ff75d7942882,AREA3\Random\RandomSound_001__a_lava_rnd_bubleSeq.wav,AREA3.RSC,AREA3.PRJ,,
+AREA3,Random,2,3,a_cricket_haha,204798,22050,1,16,4.643946,5eb7b4780bed7c5b40e565e41d8964a53f7875720af2f6dc4e4f3beecfc4b26e,AREA3\Random\RandomSound_002__a_cricket_haha.wav,AREA3.RSC,AREA3.PRJ,,
+AREA3,Random,3,4,a_jung_woodpre1,401408,22050,1,16,9.102222,8d2308809f9f573e9e40d97359406b058fd40a31f93e02e33fcdec60705702b5,AREA3\Random\RandomSound_003__a_jung_woodpre1.wav,AREA3.RSC,AREA3.PRJ,,
+AREA3,Random,4,5,a_criket7,109568,22050,1,16,2.484535,fa5ab6b3a4d5ecc9fbb25ec676f57cb52b5cd8c2f8ca3592de1a70ee3dd7d4a9,AREA3\Random\RandomSound_004__a_criket7.wav,AREA3.RSC,AREA3.PRJ,,
+AREA3,Random,5,6,b_sand_long3,198656,22050,1,16,4.504671,79071cfa124b27760cb536e419573f9e7ffd761ba3f016aa043f8f3aa0d89349,AREA3\Random\RandomSound_005__b_sand_long3.wav,AREA3.RSC,AREA3.PRJ,,
+AREA3,Random,6,7,b_CaughtinSand1,129792,22050,1,16,2.943129,3027416650e8e6bcd2144858e158f5f525bd0755aa43a7ea6d6e00fcce420940,AREA3\Random\RandomSound_006__b_CaughtinSand1.wav,AREA3.RSC,AREA3.PRJ,,
+AREA3,Random,7,8,b_distant_trexCall,109680,22050,1,16,2.487075,d2d60ff9725dc2a1233636ba3a86346b5bcb0480c6547fdd0107f289d6df866f,AREA3\Random\RandomSound_007__b_distant_trexCall.wav,AREA3.RSC,AREA3.PRJ,,
+AREA3,Random,8,9,b_distant_trumpet,203776,22050,1,16,4.620771,d7306657e64ec0339c7ae64c3332a06bfb1902d9331fb1500d3befe3bfaa1b81,AREA3\Random\RandomSound_008__b_distant_trumpet.wav,AREA3.RSC,AREA3.PRJ,,
+AREA3,Ambient,0,1,a_jungle4,261120,22050,1,16,5.921088,0645cd412217e5a651e0d9140dc74bb521b6588764d075be7666219c23c9dd8d,AREA3\Ambient\AmbientSound_000__a_jungle4.wav,AREA3.RSC,AREA3.PRJ,6,20
+AREA3,Ambient,1,2,a_water_lakeANDjungle,364544,22050,1,16,8.266304,93382515b29f165f56f5efeac1fb7f92878a6a384886579266b3753c3df3a9bc,AREA3\Ambient\AmbientSound_001__a_water_lakeANDjungle.wav,AREA3.RSC,AREA3.PRJ,3,20
+AREA3,Ambient,2,3,a_water_sea,347664,22050,1,16,7.883537,d67f664454b830d24035bcf0889d634063fc9178983d51514110ecf316cf350f,AREA3\Ambient\AmbientSound_002__a_water_sea.wav,AREA3.RSC,AREA3.PRJ,3,128
+AREA3,Ambient,3,4,a_lava_short,87552,22050,1,16,1.985306,1ac802be88bb1861621927a9f456b33b5d68b7b14c14a3e24140de39c91e8bd1,AREA3\Ambient\AmbientSound_003__a_lava_short.wav,AREA3.RSC,AREA3.PRJ,2,200
+AREA3,Ambient,4,5,a_sandwind,220034,22050,1,16,4.989433,9bb005277d3b9fad3f205f13ce8699b2374c29fefb78fdd03ea92d428d7d1133,AREA3\Ambient\AmbientSound_004__a_sandwind.wav,AREA3.RSC,AREA3.PRJ,4,16
