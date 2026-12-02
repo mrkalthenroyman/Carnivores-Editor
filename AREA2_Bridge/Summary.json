@@ -1,0 +1,58 @@
+{
+  "area": "AREA2",
+  "texture_count": 68,
+  "used_in_runtime_map": 59,
+  "unused_in_runtime_map": 9,
+  "map_255_fallback_cells": {
+    "TMap1": 1023,
+    "TMap2": 1023
+  },
+  "unused_textures": [
+    {
+      "texture_id": 16,
+      "name": "A3A",
+      "png": "UNUSED__Texture016_A3A.png"
+    },
+    {
+      "texture_id": 17,
+      "name": "A3B",
+      "png": "UNUSED__Texture017_A3B.png"
+    },
+    {
+      "texture_id": 18,
+      "name": "A3C",
+      "png": "UNUSED__Texture018_A3C.png"
+    },
+    {
+      "texture_id": 20,
+      "name": "STONE_~1",
+      "png": "UNUSED__Texture020_STONE_~1.png"
+    },
+    {
+      "texture_id": 21,
+      "name": "STONE_~2",
+      "png": "UNUSED__Texture021_STONE_~2.png"
+    },
+    {
+      "texture_id": 22,
+      "name": "STONE_~3",
+      "png": "UNUSED__Texture022_STONE_~3.png"
+    },
+    {
+      "texture_id": 30,
+      "name": "SAND52_1",
+      "png": "UNUSED__Texture030_SAND52_1.png"
+    },
+    {
+      "texture_id": 50,
+      "name": "r1d",
+      "png": "UNUSED__Texture050_r1d.png"
+    },
+    {
+      "texture_id": 51,
+      "name": "r1a",
+      "png": "UNUSED__Texture051_r1a.png"
+    }
+  ],
+  "classification_note": "UNUSED means no effective reference from TMap1/TMap2 after applying the original game's CreateTMap() rule: value 255 is replaced with texture index 1."
+}

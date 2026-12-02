@@ -1,0 +1,17 @@
+{
+  "note": "Name match only; it is not proof of object purpose.",
+  "objects": [
+    {
+      "object_id": 7,
+      "name": "br",
+      "placed_cells": 0,
+      "coordinates": []
+    },
+    {
+      "object_id": 8,
+      "name": "br3",
+      "placed_cells": 0,
+      "coordinates": []
+    }
+  ]
+}

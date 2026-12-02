@@ -1,0 +1,89 @@
+{
+  "area": "AREA2",
+  "map_bytes": 2228224,
+  "texture_count": 68,
+  "object_count": 22,
+  "coordinate_system": {
+    "x": "zero-based MAP column, left-to-right in the extracted image",
+    "y": "zero-based MAP row, top-to-bottom in the extracted image",
+    "engine_world_x": "x * 256 + 128",
+    "engine_world_z": "y * 256 + 128",
+    "note": "These are MAP cell coordinates, not editor screen pixels. Check editor orientation before manually entering them."
+  },
+  "unused_textures": [
+    {
+      "texture_id": 16,
+      "name": "A3A",
+      "map_cells": 0
+    },
+    {
+      "texture_id": 17,
+      "name": "A3B",
+      "map_cells": 0
+    },
+    {
+      "texture_id": 18,
+      "name": "A3C",
+      "map_cells": 0
+    },
+    {
+      "texture_id": 20,
+      "name": "STONE_~1",
+      "map_cells": 0
+    },
+    {
+      "texture_id": 21,
+      "name": "STONE_~2",
+      "map_cells": 0
+    },
+    {
+      "texture_id": 22,
+      "name": "STONE_~3",
+      "map_cells": 0
+    },
+    {
+      "texture_id": 30,
+      "name": "SAND52_1",
+      "map_cells": 0
+    },
+    {
+      "texture_id": 50,
+      "name": "r1d",
+      "map_cells": 0
+    },
+    {
+      "texture_id": 51,
+      "name": "r1a",
+      "map_cells": 0
+    }
+  ],
+  "bridge_named_objects": [
+    {
+      "object_id": 7,
+      "name": "br",
+      "placed_cells": 0,
+      "coordinates": []
+    },
+    {
+      "object_id": 8,
+      "name": "br3",
+      "placed_cells": 0,
+      "coordinates": []
+    }
+  ],
+  "landing_marker_count": 8,
+  "outputs": [
+    "TextureUsageSummary.csv",
+    "TextureCellCoordinates.csv",
+    "ObjectPlacementSummary.csv",
+    "ObjectCellCoordinates.csv",
+    "LandingMarkers.csv",
+    "BridgeNamedObjects.json",
+    "Height_Water_Shoreline.png",
+    "TMap1_TextureIDs.png",
+    "TMap2_TextureIDs.png",
+    "OMap_ObjectIDs.png",
+    "TextureColorLegend.csv",
+    "ObjectColorLegend.csv"
+  ]
+}
