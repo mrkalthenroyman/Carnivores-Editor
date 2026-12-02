@@ -1,0 +1,18 @@
+{
+  "area": "AREA1",
+  "texture_count": 40,
+  "used_in_runtime_map": 39,
+  "unused_in_runtime_map": 1,
+  "map_255_fallback_cells": {
+    "TMap1": 899,
+    "TMap2": 899
+  },
+  "unused_textures": [
+    {
+      "texture_id": 7,
+      "name": "sand52",
+      "png": "UNUSED__Texture007_sand52.png"
+    }
+  ],
+  "classification_note": "UNUSED means no effective reference from TMap1/TMap2 after applying the original game's CreateTMap() rule: value 255 is replaced with texture index 1."
+}
