@@ -1,0 +1,41 @@
+{
+  "area": 5,
+  "rsc_file": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\Carnivores Ice Age\\HUNTDAT\\AREAS\\area5.rsc",
+  "map_file": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\Carnivores Ice Age\\HUNTDAT\\AREAS\\area5.map",
+  "rsc": {
+    "rsc_bytes": 8097754,
+    "texture_count": 49,
+    "model_count": 22,
+    "animated_models": 0,
+    "model_data_end_offset": 5358896,
+    "fog_count": 1,
+    "random_count": 24,
+    "ambient_count": 4,
+    "water_count": 6,
+    "parsed_end_offset": 8097754,
+    "trailing_bytes": 0,
+    "note": "The Ice Age runtime RSC audio tail stores each sound as a byte length followed by sample data. Ambient records then store TRD indices/parameters, RSFXCount and AVolume; no filename field is read by Resources.cpp."
+  },
+  "map": {
+    "map_bytes": 14155776,
+    "ambmap_offset": 13893632,
+    "ambmap_offset_hex": "0xD40000",
+    "ambmap_cells": 262144,
+    "ambient_id_histogram_zero_based": {
+      "0": 157422,
+      "1": 88668,
+      "2": 8223,
+      "3": 7831
+    }
+  },
+  "ambient_ids_not_used_by_map_zero_based": [],
+  "random_ids_not_referenced_by_ambient_zero_based": [
+    10
+  ],
+  "invalid_ambient_ids_in_map_zero_based": [],
+  "rsc_literal_string_candidate_count": 24974,
+  "map_literal_string_candidate_count": 5698,
+  "rsc_strong_file_path_candidate_count": 1708,
+  "rsc_string_candidates_inside_audio_payloads": 289,
+  "conclusion_guard": "A text candidate is not an original audio filename unless its offset is outside sample payload data and its role is independently established. The engine's RSC audio loader uses length+sample bytes, not a filename field."
+}
