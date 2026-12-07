@@ -1,0 +1,28 @@
+{
+  "area": 4,
+  "source_map": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\Carnivores Ice Age\\HUNTDAT\\AREAS\\area4.map",
+  "source_rsc": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\Carnivores Ice Age\\HUNTDAT\\AREAS\\area4.rsc",
+  "map_bytes": 14155776,
+  "map_ambient_cells": 262144,
+  "map_ambient_histogram": {
+    "0": 116169,
+    "1": 109031,
+    "2": 1651,
+    "3": 7833,
+    "4": 27460
+  },
+  "rsc_bytes": 8559662,
+  "textures": 73,
+  "models": 20,
+  "animated_models": 0,
+  "fogs": 2,
+  "ambient_count": 5,
+  "random_count": 15,
+  "water_count": 5,
+  "unused_ambient_ids_not_referenced_by_map": [],
+  "unused_random_ids_not_referenced_by_any_ambient": [],
+  "random_ids_referenced_only_by_unmapped_ambients": [],
+  "invalid_ambient_ids_in_map": [],
+  "invalid_random_ids_in_ambient_records": [],
+  "manifest": "C:\\Users\\Mr Kalthen Roy Man\\Desktop\\Carnivores Ice Age\\HUNTDAT\\IceAge_Audio_Extracted\\AREA4\\audio_manifest.csv"
+}
