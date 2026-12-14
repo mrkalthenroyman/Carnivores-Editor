@@ -1,0 +1,30 @@
+Carnivores Soft. Build v1.02. Nov. 01 1998.
+Creating main window...Ok.
+
+==Init Direct Sound==
+SFX heap created
+Back Sound Buffer created.
+DirectSoundEnumerate: Ok
+Sound System failed
+
+==Init Direct Draw==
+DirectDrawCreate: Ok
+QueryInterface: Ok
+SetCooperativeLevel: Ok
+Direct Draw activated.
+
+Init Engine: Ok.
+== Loading resources ==
+Loading resources: Done.
+Entering messages loop.
+  Entered menu
+Trophy Loaded.
+  Entered game
+Trophy Saved.
+Trophy Loaded.
+  Entered menu
+  Entered game
+Trophy Saved.
+Trophy Saved.
+  Entered menu
+Game normal shutdown.
