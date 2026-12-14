@@ -1,0 +1,4 @@
+﻿"FolderA","FolderB","FilesA","FilesB","CommonPaths","IdenticalFiles","DifferentFiles","OnlyInA","OnlyInB"
+"CarnivoresDemo","Carnivores Demo","117","117","117","116","1","0","0"
+"CarnivoresDemo","carnivoresdemo12","117","118","117","115","2","0","1"
+"carnivoresdemo12","Carnivores Demo","118","117","117","115","2","1","0"
