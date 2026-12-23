@@ -1,0 +1,69 @@
+--- main_revision16.c	2026-11-17 19:55:17.824527440 +0000
++++ main_revision16_patched.c	2026-11-17 19:55:17.838356540 +0000
+@@ -2134,7 +2134,8 @@
+         return;
+     }
+ 
+-    if (__osname(&true_name) == 0)
++    /* IBM documents a non-negative return value on success and -1 on failure. */
++    if (__osname(&true_name) >= 0)
+     {
+         set_text(info->os_family, sizeof(info->os_family), true_name.sysname);
+         set_text(info->product, sizeof(info->product), true_name.sysname);
+@@ -3758,6 +3759,38 @@
+ 
+ 
+ /*
++ * Returns 1 when the whitespace-separated list contains exactly the word.
++ * Used for CPU flag lists, where a plain strstr would also match longer
++ * words that merely contain it.
++ */
++static int list_contains_word(const char *list, const char *word)
++{
++    size_t word_length;
++    const char *found;
++
++    if (list == NULL || word == NULL || word[0] == '\0')
++    {
++        return 0;
++    }
++
++    word_length = strlen(word);
++    found = list;
++    while ((found = strstr(found, word)) != NULL)
++    {
++        int starts_word = (found == list || found[-1] == ' ' || found[-1] == '\t');
++        int ends_word = (found[word_length] == '\0' || found[word_length] == ' ' ||
++                         found[word_length] == '\t');
++        if (starts_word && ends_word)
++        {
++            return 1;
++        }
++        found += word_length;
++    }
++    return 0;
++}
++
++
++/*
+  * C library and environment detection.
+  * WSL/container classification uses recognizable markers, not a security
+  * attestation. Several markers may be reported together (for example WSL
+@@ -4026,6 +4059,17 @@
+         set_text(info->virtualization, sizeof(info->virtualization), "Hyper-V (DMI hint)");
+         set_text(info->virtualization_source, sizeof(info->virtualization_source), "DMI strings");
+     }
++    /* Last resort: many guests (for example KVM or Firecracker microVMs) expose
++       no DMI data at all, but x86 CPUs report a "hypervisor" flag that the
++       kernel copies into /proc/cpuinfo. It says a hypervisor is present, not
++       which one. */
++    else if (list_contains_word(info->cpu_features, "hypervisor"))
++    {
++        set_text(info->virtualization, sizeof(info->virtualization),
++                 "Hypervisor present (CPU flag; vendor not identified)");
++        set_text(info->virtualization_source, sizeof(info->virtualization_source),
++                 "/proc/cpuinfo flags: hypervisor");
++    }
+ 
+     is_wsl = 0;
+     file = fopen("/proc/sys/kernel/osrelease", "r");

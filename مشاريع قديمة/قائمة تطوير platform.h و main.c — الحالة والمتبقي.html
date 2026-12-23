@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta name="viewport" content="width=device-width">
+<title>قائمة تطوير platform.h و main.c — الحالة والمتبقي</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1f1e1d;background:#fff;overflow-wrap:break-word}
+p,h1,h2,h3,h4,h5,h6,li,td,th,figcaption{unicode-bidi:plaintext}
+h1,h2,h3,h4,h5,h6{line-height:1.3}
+img{max-width:100%;height:auto}
+.crop{display:inline-block;position:relative;overflow:hidden;max-width:100%}
+.crop img{position:absolute;max-width:none}
+figure{margin:1.5rem 0}
+figcaption{color:#5e5d59;font-size:.875rem}
+[data-align=center]{display:block;margin-inline:auto;text-align:center}
+[data-align=right]{display:block;margin-left:auto;text-align:right}
+table{border-collapse:collapse;margin:1rem 0}
+th,td{border:1px solid #d1cfc5;padding:.4rem .6rem;vertical-align:top}
+th{background:#f5f4ed;text-align:start}
+table[data-door-borders] :is(th,td){border-width:0}
+table[data-door-borders=horizontal] :is(th,td){border-block-width:1px}
+pre,code{font-family:ui-monospace,monospace;font-size:.875em;background:#f5f4ed}
+pre{padding:1rem;white-space:pre-wrap}
+pre code{font-size:inherit}
+blockquote{margin-inline:0;padding-inline-start:1rem;border-inline-start:3px solid #d1cfc5}
+blockquote[data-callout]{position:relative;padding:10px 16px 10px 44px;border:0;border-radius:12px;background:14px 13px/20px no-repeat;color:#1f1e1d;color-scheme:light;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+blockquote[data-callout=info]{background-color:#e5effb;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%231757ac' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7.376'/%3E%3Ccircle cx='10' cy='6.5' r='.375' fill='%231757ac'/%3E%3Cpath d='M10 9.63V13.38'/%3E%3C/svg%3E")}
+blockquote[data-callout=success]{background-color:#def2e0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23006c10' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7.375'/%3E%3Cpath d='M6.75 10.375L9.25 13.125L13.25 7.375'/%3E%3C/svg%3E")}
+blockquote[data-callout=warning]{background-color:#fef6e3;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23794c02' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15.958 11.5L12.727 6.24C11.824 4.77 11.373 4.04 10.794 3.79C10.287 3.57 9.713 3.57 9.206 3.79C8.627 4.04 8.176 4.77 7.273 6.24L4.042 11.5C3.063 13.09 2.574 13.89 2.63 14.55C2.679 15.12 2.972 15.64 3.434 15.98C3.964 16.38 4.899 16.38 6.769 16.38L13.231 16.38C15.101 16.38 16.036 16.38 16.566 15.98C17.028 15.64 17.321 15.12 17.37 14.55C17.426 13.89 16.937 13.09 15.958 11.5ZM10 7.62V10.38'/%3E%3Ccircle cx='10' cy='13' r='.375' fill='%23794c02'/%3E%3C/svg%3E")}
+.callout-lead{position:absolute;left:14px;opacity:0}
+blockquote[data-callout]>:first-child{margin-top:0}
+blockquote[data-callout]>:last-child{margin-bottom:0}
+li>p{margin:.25rem 0}
+li[data-checked]{list-style:none}
+li[data-checked]>:is(p,h1,h2,h3,h4,h5,h6):first-child{display:inline}
+mark{background:#fde5b4}
+mark[data-color=green]{background:#c7eac5}
+mark[data-color=blue]{background:#cfe2f9}
+mark[data-color=pink]{background:#f7d3e0}
+mark[data-color=purple]{background:#e0dcf8}
+mark[data-color=grey]{background:#e1e1de}
+mark[data-color=red]{background:#f9bebe}
+mark[data-color=orange]{background:#f7d9ca}
+mark[data-color=teal]{background:#bfeee5}
+[data-bg-deep]{color-scheme:dark;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+[data-bg-deep] a[href]{color:light-dark(#00e,#9dc8f7)}
+[data-bg-deep] code{background:#fff3;background:light-dark(#f5f4ed,#fff3)}
+a mark[data-bg-deep]{text-decoration:underline}
+[data-bg-deep] figcaption{color:inherit}
+[data-bg-deep] :is(pre,:is(mark,th,[data-bg]):not([data-bg-deep])){color-scheme:light;color:#1f1e1d}
+[data-text-color=red]{color:#a42528;color:light-dark(#a42528,#f17778)}
+[data-text-color=yellow]{color:#895902;color:light-dark(#895902,#e49c06)}
+[data-text-color=green]{color:#006c10;color:light-dark(#006c10,#53c556)}
+[data-text-color=teal]{color:#006674;color:light-dark(#006674,#00c2c9)}
+[data-text-color=purple]{color:#5437b8;color:light-dark(#5437b8,#a89af0)}
+[data-text-color=grey]{color:#5e5e5e;color:light-dark(#5e5e5e,#a4a4a4)}
+[data-text-color=orange]{color:#90370f;color:light-dark(#90370f,#f18a59)}
+[data-text-color=pink]{color:#902552;color:light-dark(#902552,#ee7fac)}
+@supports not (color:light-dark(#000,#fff)){[data-bg-deep] [data-text-color]{color:inherit}}
+[data-door-font=sans]{font-family:system-ui}
+[data-door-font=serif]{font-family:Georgia}
+[data-door-font=mono]{font-family:ui-monospace}
+[data-door-font=arial]{font-family:Arial}
+[data-door-font=courier]{font-family:Courier New}
+[data-door-font=georgia]{font-family:Georgia}
+[data-door-font=helvetica]{font-family:Helvetica}
+[data-door-font=times]{font-family:Times New Roman}
+[data-door-font=verdana]{font-family:Verdana}
+</style>
+</head>
+<body>
+<h1 id="قائمة-تطوير-platformh-و-mainc">قائمة تطوير platform.h و main.c</h1>
+<p>آخر تحديث: 15 نوفمبر 2026 — الإصدارات: platform.h 4، main.c 5</p>
+<h2 id="1-ما-أُنجز-في-هذه-الجولة">1. ما أُنجز في هذه الجولة</h2>
+<p><strong>تصحيح ملاحظات المراجعة</strong></p>
+<ul><li><p><strong>ويندوز:</strong> صارت المعمارية الأصلية تُقرأ بـ <code>IsWow64Process2</code> أولاً، ثم <code>GetNativeSystemInfo</code>، ثم <code>GetSystemInfo</code>. كلها تُحمَّل بـ <code>GetProcAddress</code>، فلا اعتماد على قيمة <code>_WIN32_WINNT</code> ولا على SDK حديث. والسبب أن <code>GetNativeSystemInfo</code> تُرجع AMD64 للبرامج المحاكاة على ويندوز ARM64.</p></li><li><p><strong>ARM64EC قبل x64:</strong> كان منجزاً في platform.h الإصدار 3.</p></li><li><p><strong>تحويل مؤشر الدالة:</strong> استُبدل <code>(void *)GetProcAddress</code> بالنمط القياسي <code>(void (*)(void))</code> الذي لا يخالف C89.</p></li><li><p><strong>رسائل فشل الملفات:</strong> تتضمن الآن نص خطأ النظام (مثل: Is a directory)، والتقرير يظهر على الشاشة حتى لو فشلت الكتابة.</p></li></ul>
+<p><strong>معماريات 64 بت أُضيفت</strong></p>
+<ul><li><p>E2K (Elbrus): الرمز <code>__e2k__</code> [V]</p></li><li><p>SW64 (Sunway): <code>__sw_64__</code> [V، مصدر واحد]</p></li><li><p>PA-RISC 32 و64: <code>__hppa__</code> مع <code>__LP64__</code> [V]</p></li><li><p>NEC VE: <code>__ve__</code> [V]</p></li><li><p>مؤشرات 128 بت (CHERI): نموذج البيانات <code>L64P128</code> [M]</p></li><li><p>ARM64e: الرمز <code>__arm64e__</code> [M]</p></li></ul>
+<p><strong>أنظمة أُضيفت</strong></p>
+<ul><li><p>OpenHarmony: <code>__OHOS__</code> [V]، ويُفحص قبل لينكس وأندرويد</p></li><li><p>HP-UX: <code>__hpux</code> [V]</p></li><li><p>z/OS وIBM i وIRIX وTru64 وOpenVMS وRedox وSerenityOS [M]</p></li><li><p>أنظمة الوقت الحقيقي: Zephyr (<code>__ZEPHYR__</code>) وVxWorks (<code>__vxworks</code>) وRTEMS (<code>__rtems__</code>) وNuttX (<code>__NuttX__</code>) [V]</p></li><li><p>نظام يحدده المستخدم: <code>-DPLAT_CUSTOM_OS_NAME=\&quot;FreeRTOS\&quot;</code> (للأنظمة التي لا يعرّف مترجمها رمزاً)</p></li></ul>
+<p><strong>مترجمات أُضيفت:</strong> MCST lcc وNEC وHP aC++ [V]، وNVIDIA HPC وIBM XL وOracle وCray [M].</p>
+<p><strong>ربط النظام والمعمارية والـ ABI</strong></p>
+<ul><li><p><code>PLAT_TARGET_TAG</code> مثل <code>x86_64-linux-gnu</code></p></li><li><p><code>PLAT_ABI_NAME</code>: x32 وWin64 وn32 وn64 وELFv2 وlp64d وغيرها (جزء منها [M])</p></li><li><p><code>PLAT_IS_64BIT</code></p></li><li><p><code>PLAT_STATIC_ASSERT</code> وفحص ذاتي يفشل الترجمة إذا خالف حجم المؤشر المكتشف الواقع</p></li></ul>
+<p><strong>إصدارات وقت التشغيل</strong></p>
+<ul><li><p><strong>ويندوز:</strong> أسماء 7/8/8.1/10/11 وإصدارات Server، وإصدار الميزات (مثل 24H2) من السجل</p></li><li><p><strong>macOS:</strong> الاسم التسويقي، وكشف Rosetta</p></li><li><p><strong>لينكس:</strong> إصدار glibc، وكشف WSL والحاويات</p></li></ul>
+<p><strong>الأعداد الحالية:</strong> 39 نظاماً (إضافة إلى &quot;مخصص&quot;)، و37 معرّف معمارية منها 16 بعرض كلمة 64 بت، و22 مترجماً، و14 اسم جهاز.</p>
+<h2 id="2-ما-اختُبر-وما-لم-يُختبر">2. ما اختُبر وما لم يُختبر</h2>
+<table><thead><tr><th>الجزء</th><th>الحالة</th></tr></thead><tbody><tr><td>لينكس x86-64 بـ GCC</td><td>ترجمة وتشغيل حقيقيان تحت C89 وC99 وC11 الصارمة</td></tr><tr><td>منطق اكتشاف المنصات الجديدة</td><td>محاكاة بتعريف الرموز يدوياً (معالجة مسبقة): يثبت صحة الاختيار، لا وجود الرمز في المترجم الحقيقي</td></tr><tr><td>فرع ويندوز</td><td>فُحصت الأنواع والتواقيع بترويسة windows.h <strong>مزيّفة</strong> على لينكس؛ لم يُترجم على ويندوز حقيقي</td></tr><tr><td>فروع Apple وAndroid</td><td>لم تُترجم</td></tr><tr><td>أجهزة الألعاب</td><td>لا حزم SDK؛ الرموز من مصادر عامة فقط</td></tr></tbody></table>
+<h2 id="3-ما-بقي-لـ-64-بت">3. ما بقي لـ 64 بت</h2>
+<p><strong>معماريات:</strong> ARC64 (لم أتحقق من رمزه)، ورمز <code>__CHERI__</code> كعلامة مستقلة، وتحقق من MIPS64 وSPARC64 على مترجمات حقيقية، ووضع ARM64X في ويندوز.</p>
+<p><strong>أنظمة:</strong> illumos وGNU Hurd وINTEGRITY (رموزها [M])، وتمييز Meta Quest وChromeOS وTizen وwebOS وFire OS وقت التشغيل، ومعرفة UEFI.</p>
+<p><strong>أجهزة:</strong> Nintendo Switch 2 (لم أجد رمز مترجم عاماً، والمصدر حزمة نينتندو الرسمية)، والتحقق من أن PS5 Pro يشترك في رمز PS5.</p>
+<p><strong>مترجمات:</strong> Zig وBiSheng (يظهران كـ Clang)، وEmbarcadero وDigital Mars.</p>
+<h2 id="4-ما-بقي-في-الإصدارات-وقت-التشغيل">4. ما بقي في الإصدارات وقت التشغيل</h2>
+<ul><li><p>تحقق من أرقام بناء Windows Server (14393 و17763 و20348 و26100) [M].</p></li><li><p>تحقق من الاسم التسويقي لـ macOS ومن <code>sysctl.proc_translated</code> [M].</p></li><li><p>إصدار OpenHarmony الفعلي (لا واجهة C نعرفها له).</p></li><li><p>كشف المحاكاة على لينكس (qemu-user).</p></li><li><p>إصدار النظام على أجهزة الألعاب (يحتاج SDK).</p></li><li><p>Android: الشركة المصنّعة والجهاز، لتمييز مشتقات النظام.</p></li></ul>
+<h2 id="5-أبرز-الاحتياجات-بجانب-البقية">5. أبرز الاحتياجات بجانب البقية</h2>
+<ol><li><p><strong>جدول واحد للأهداف (نظام × معمارية × ABI)</strong> يُولَّد منه platform.h بدل التحرير اليدوي.</p></li><li><p><strong>وسم المصدر لكل رمز قديم:</strong> الرموز المضافة قبل الإصدار 4 ليس لها وسم [V]/[M] بعد.</p></li><li><p><strong>لقطات اختبار:</strong> ناتج <code>gcc -dM -E</code> لكل هدف، تُقارَن عند كل تعديل.</p></li><li><p><strong>مترجمات حقيقية:</strong> GitHub Actions لويندوز وmacOS وأجهزة ARM، ثم QEMU لبقية المعماريات.</p></li><li><p><strong>واجهة HAL</strong> للإخراج على المتحكمات (main.c يفترض وجود printf).</p></li><li><p><strong>لغة واحدة للتعليقات:</strong> platform.h بالعربية وmain.c بالإنجليزية حالياً.</p></li><li><p><strong>قرار مبكر:</strong> هل تبقى النصوص المطبوعة إنجليزية (مناسبة لأدوات المعالجة)؟</p></li></ol>
+<h2 id="6-ترتيب-مقترح-للجولة-القادمة">6. ترتيب مقترح للجولة القادمة</h2>
+<ol><li><p>ترجمة main.c على ويندوز 10 الذي لديك (دقيقة واحدة) للتحقق من الفرع الجديد.</p></li><li><p>جدول الأهداف ومولّد platform.h.</p></li><li><p>التحقق من الرموز [M] بمترجمات حقيقية أو وثائق رسمية.</p></li><li><p>مصفوفة الاختبار الآلية.</p></li></ol>
+<h2 id="7-تحديث-16-نوفمبر-2026-نطاق-32-إلى-64-بت-الإصدار-المرشح-rc1">7. تحديث 16 نوفمبر 2026: نطاق 32 إلى 64 بت (الإصدار المرشح RC1)</h2>
+<p><strong>قرارات النطاق:</strong> المعماريات من 32 إلى 64 بت فقط، وأنظمة هذه السنة وما قبلها. أُجِّل 8 و16 بت، ومؤشرات 128 بت، وما يظهر بعد 2026.</p>
+<p><strong>ما أُنجز:</strong></p>
+<ul><li><p>ملاحظات الصورة الأولى والثانية عولجت كلها.</p></li><li><p>رموز المعماريات والأنظمة راجعتها في مصادر عامة، والسجل الكامل في MACRO_SOURCES.md.</p></li><li><p>أُضيف s390 (31 بت) وGNU Hurd وINTEGRITY وillumos.</p></li><li><p>نوع ويندوز (Home وPro وServer Core) من السجل، ونوع جهاز أندرويد.</p></li><li><p>macOS 27 &quot;Golden Gate&quot; (صدر في 14 سبتمبر 2026) وكشف Rosetta على مثال Apple الرسمي.</p></li><li><p>أرقام بناء Windows Server تحققتُ منها من عدة مصادر.</p></li><li><p>حزمة اختبار: 66 اختباراً للرموز بنتائج مكتوبة يدوياً (اختُبر أنها تفشل حين يُخرَّب الملف)، وسكربت لمترجمات حقيقية عبر QEMU، ودليل اختبار يدوي TESTING.md.</p></li></ul>
+<p><strong>الأعداد الحالية:</strong> 41 نظاماً، و38 معرّف معمارية (منها 13 بعرض كلمة 32 بت و16 بعرض 64 بت)، و22 مترجماً.</p>
+<p><strong>ما بقي قبل أن يكتمل التحقق:</strong></p>
+<ul><li><p>ترجمة main.c على ويندوز 10 وWindows ARM64 وmacOS وأندرويد (لم يُترجم أي منها على نظام حقيقي).</p></li><li><p>تشغيل build_matrix.sh حيث تتوفر مترجمات ARM وRISC-V وPowerPC وMIPS وs390x.</p></li><li><p>الرموز [M] في MACRO_SOURCES.md، خصوصاً رموز أجهزة الألعاب.</p></li><li><p>عمل جدول الأهداف الذي يُولَّد منه platform.h، وواجهة HAL، وكلاهما بعد الاختبار الفعلي.</p></li></ul>
+</body>
+</html>
